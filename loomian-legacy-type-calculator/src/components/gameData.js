@@ -48,7 +48,8 @@ function toListEntry(key, l) {
             rdefense: b.defenseR,
             speed: b.speed,
         },
-        gender: l.gender || [],
+        // App gender list, else the calculator's single fixed gender.
+        gender: l.genders || (l.gender ? [l.gender] : []),
         abilities: l.abilities || (l.ability ? [l.ability] : []),
         secretAbility: l.sAbility ? l.sAbility[0] : undefined,
         requiredItem: l.item,
@@ -104,7 +105,10 @@ export function canonicalName(text, names) {
 }
 
 // Items for the item picker: everything with details, plus any battle item missing from itemInfo.
-export const itemList = [...new Set([...Object.keys(itemInfo), ...items])].map((name) => ({
+// The calculator spells two items "Metalic"; the app uses "Metallic".
+const battleItems = items.map((n) => n.replace(/^Metalic /, 'Metallic '));
+
+export const itemList = [...new Set([...Object.keys(itemInfo), ...battleItems])].map((name) => ({
     name,
     description: itemInfo[name]?.description || '',
     icon: getIcon(itemInfo[name]?.icon || name.toLowerCase().replace(/[^a-z0-9]/g, ''), ITEM_PLACEHOLDER),

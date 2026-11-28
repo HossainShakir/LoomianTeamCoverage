@@ -1,5 +1,5 @@
 // Loomian data in the format used by the Loomian damage calculator.
-// App-only fields (movepool, gender, tier, icon, formerNames, typeVariants, specialTypeChart, itemInfo)
+// App-only fields (movepool, genders, tier, icon, formerNames, typeVariants, specialTypeChart, itemInfo)
 // are extra keys the damage calculator ignores.
 
 var loomians = {
@@ -12,7 +12,7 @@ var loomians = {
         tier: "LC",
         weight: 20,
         height: 33,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 57,
             energy: 51,
@@ -39,7 +39,7 @@ var loomians = {
         tier: "NFE",
         weight: 39,
         height: 59,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 61,
             energy: 67,
@@ -65,7 +65,7 @@ var loomians = {
         sAbility: ["Terrifying"],
         weight: 98,
         height: 82,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 89,
             energy: 88,
@@ -93,7 +93,7 @@ var loomians = {
         tier: "LC",
         weight: 17,
         height: 30,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 63,
             energy: 51,
@@ -120,7 +120,7 @@ var loomians = {
         tier: "NFE",
         weight: 35,
         height: 42,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 78,
             energy: 67,
@@ -146,7 +146,7 @@ var loomians = {
         sAbility: ["Power Napper"],
         weight: 91,
         height: 63,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 105,
             energy: 88,
@@ -174,7 +174,7 @@ var loomians = {
         tier: "LC",
         weight: 15,
         height: 28,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 45,
             energy: 51,
@@ -202,7 +202,7 @@ var loomians = {
         tier: "NFE",
         weight: 37,
         height: 46,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 55,
             energy: 67,
@@ -228,7 +228,7 @@ var loomians = {
         sAbility: ["Thriving Pace"],
         weight: 74,
         height: 64,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 75,
             energy: 88,
@@ -256,7 +256,7 @@ var loomians = {
         tier: "LC",
         weight: 17,
         heigth: 29,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 45,
             energy: 51,
@@ -283,7 +283,7 @@ var loomians = {
         tier: "NFE",
         weight: 25,
         height: 52,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 57,
             energy: 67,
@@ -308,7 +308,7 @@ var loomians = {
         sAbility: ["Applied Frustration"],
         weight: 80,
         height: 77,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 86,
             energy: 88,
@@ -336,7 +336,7 @@ var loomians = {
         tier: "LC",
         weight: 8,
         height: 26,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 47,
             energy: 51,
@@ -363,7 +363,7 @@ var loomians = {
         tier: "NFE",
         weight: 30,
         height: 61,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 60,
             energy: 67,
@@ -388,7 +388,7 @@ var loomians = {
         sAbility: ["Demanding"],
         weight: 65,
         height: 80,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 76,
             energy: 88,
@@ -415,7 +415,7 @@ var loomians = {
         tier: "LC",
         weight: 6,
         height: 19,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 55,
             energy: 51,
@@ -441,7 +441,7 @@ var loomians = {
         tier: "NFE",
         weight: 35,
         height: 57,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 65,
             energy: 67,
@@ -466,7 +466,7 @@ var loomians = {
         sAbility: ["Staunch"],
         weight: 108,
         height: 92,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 132,
             energy: 88,
@@ -493,7 +493,7 @@ var loomians = {
         tier: "LC",
         weight: 14,
         height: 27,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 51,
             energy: 51,
@@ -519,7 +519,7 @@ var loomians = {
         tier: "NFE",
         weight: 33,
         height: 49,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 71,
             energy: 67,
@@ -544,7 +544,7 @@ var loomians = {
         sAbility: ["Brute Force"],
         weight: 59,
         height: 87,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 78,
             energy: 88,
@@ -572,7 +572,7 @@ var loomians = {
         tier: "LC",
         weight: 10,
         height: 14,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 50,
             energy: 41,
@@ -598,7 +598,7 @@ var loomians = {
         sAbility: ["Overshadow"],
         weight: 38,
         height: 39,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 75,
             energy: 84,
@@ -625,7 +625,7 @@ var loomians = {
         sAbility: ["Illuminate"],
         weight: 37,
         height: 39,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 75,
             energy: 84,
@@ -652,7 +652,7 @@ var loomians = {
         sAbility: ["Total Eclipse"],
         weight: 42,
         height: 45,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Total Eclipse", typeChart: "TotalEclipse" }],
         baseStats: {
             hp: 75,
@@ -660,8 +660,8 @@ var loomians = {
             attack: 106,
             defense: 90,
             attackR: 106,
-            defenseR: 75,
-            speed: 89
+            defenseR: 88,
+            speed: 101
         },
         movepool: [
             "Scapegoat", "Sharpen", "Raging Howl", "Raging Tackle", "Gamma Pulse", "Dark Surge",
@@ -682,7 +682,7 @@ var loomians = {
         tier: "LC",
         weight: 7,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 35,
             energy: 37,
@@ -708,7 +708,7 @@ var loomians = {
         tier: "NFE",
         weight: 14,
         height: 35,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 50,
             energy: 46,
@@ -732,7 +732,7 @@ var loomians = {
         sAbility: ["Flutter"],
         weight: 20,
         height: 45,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 70,
             energy: 80,
@@ -758,7 +758,7 @@ var loomians = {
         sAbility: ["Double Strike"],
         weight: 154,
         height: 62,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 72,
             energy: 80,
@@ -786,7 +786,7 @@ var loomians = {
         tier: "LC",
         weight: 7,
         height: 16,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 44,
             energy: 40,
@@ -813,7 +813,7 @@ var loomians = {
         tier: "NFE",
         weight: 15,
         height: 32,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 54,
             energy: 56,
@@ -838,7 +838,7 @@ var loomians = {
         sAbility: ["Rev Up"],
         weight: 44,
         height: 63,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 79,
             energy: 85,
@@ -865,7 +865,7 @@ var loomians = {
         tier: "LC",
         weight: 7,
         height: 14,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Coursing Venom", typeChart: "CoursingVenom" }],
         baseStats: {
             hp: 45,
@@ -891,7 +891,7 @@ var loomians = {
         sAbility: ["Coursing Venom"],
         weight: 24,
         height: 37,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Coursing Venom", typeChart: "CoursingVenom" }],
         baseStats: {
             hp: 85,
@@ -920,7 +920,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 15,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Woodsman", typeChart: "Woodsman" }],
         baseStats: {
             hp: 55,
@@ -946,9 +946,10 @@ var loomians = {
         types: ["Bug", "Plant"],
         abilities: ["Mystery Toxins", "Woodsman"],
         sAbility: ["Drainage"],
+        otherForms: ["Florant-Flychomp"],
         weight: 33,
         height: 44,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Woodsman", typeChart: "Woodsman" }],
         baseStats: {
             hp: 105,
@@ -976,9 +977,10 @@ var loomians = {
         ability: "Power Jaw",
         soulMove: "Carnivorous Snap",
         item: "Floraburst",
+        baseSpecies: "Florant",
         weight: 33,
         height: 44,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 105,
             energy: 88,
@@ -1008,7 +1010,7 @@ var loomians = {
         tier: "LC",
         weight: 6,
         height: 14,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 35,
             energy: 39,
@@ -1034,7 +1036,7 @@ var loomians = {
         tier: "NFE",
         weight: 12,
         height: 33,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 60,
             energy: 48,
@@ -1058,7 +1060,7 @@ var loomians = {
         sAbility: ["Bug Fever"],
         weight: 37,
         height: 65,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 75,
             energy: 85,
@@ -1083,7 +1085,7 @@ var loomians = {
         sAbility: ["Slick Shell"],
         weight: 33,
         height: 44,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 94,
             energy: 87,
@@ -1111,7 +1113,7 @@ var loomians = {
         tier: "LC",
         weight: 14,
         height: 32,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 55,
             energy: 48,
@@ -1138,7 +1140,7 @@ var loomians = {
         sAbility: ["Ability Thief"],
         weight: 30,
         height: 48,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 95,
             energy: 80,
@@ -1167,7 +1169,7 @@ var loomians = {
         tier: "LC",
         weight: 21,
         height: 25,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 62,
             energy: 46,
@@ -1192,7 +1194,7 @@ var loomians = {
         sAbility: ["Resilience"],
         weight: 53,
         height: 49,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 102,
             energy: 71,
@@ -1219,7 +1221,7 @@ var loomians = {
         tier: "LC",
         weight: 17,
         height: 29,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Prismatic", typeChart: "Prismatic" }, { ability: "Lightning Rod", typeChart: "LightningRod" }],
         baseStats: {
             hp: 50,
@@ -1246,7 +1248,7 @@ var loomians = {
         sAbility: ["Prismatic"],
         weight: 57,
         height: 51,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Prismatic", typeChart: "Prismatic" }, { ability: "Lightning Rod", typeChart: "LightningRod" }],
         baseStats: {
             hp: 80,
@@ -1275,7 +1277,7 @@ var loomians = {
         tier: "LC",
         weight: 12,
         height: 15,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 70,
             energy: 41,
@@ -1303,7 +1305,7 @@ var loomians = {
         tier: "NFE",
         weight: 30,
         height: 44,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 90,
             energy: 65,
@@ -1327,9 +1329,10 @@ var loomians = {
         types: ["Plant"],
         abilities: ["Mystery Toxins", "Ungracious Host"],
         sAbility: ["Slimy"],
+        otherForms: ["Gastroak-Terraform"],
         weight: 130,
         height: 93,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 120,
             energy: 88,
@@ -1354,9 +1357,10 @@ var loomians = {
         ability: "Insulated",
         soulMove: "Flora Blast",
         item: "Gastroburst",
+        baseSpecies: "Gastroak",
         weight: 130,
         height: 93,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         specialTypeChart: "Insulated",
         baseStats: {
             hp: 140,
@@ -1381,11 +1385,12 @@ var loomians = {
         types: ["Plant"],
         abilities: ["Communication", "Territorial"],
         sAbility: ["Noxious Weeds"],
+        otherForms: ["Kabunga-Halloween"],
         finalEvo: false,
         tier: "LC",
         weight: 24,
         height: 35,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Noxious Weeds", typeChart: "NoxiousWeeds" }],
         baseStats: {
             hp: 52,
@@ -1410,11 +1415,12 @@ var loomians = {
         types: ["Plant", "Mind"],
         abilities: ["Communication", "Expertise"],
         sAbility: ["Noxious Weeds"],
+        baseSpecies: "Kabunga",
         finalEvo: false,
         tier: "LC",
         weight: 24,
         height: 35,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Noxious Weeds", typeChart: "NoxiousWeeds" }],
         baseStats: {
             hp: 65,
@@ -1442,7 +1448,7 @@ var loomians = {
         sAbility: ["Noxious Weeds"],
         weight: 117,
         height: 85,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Noxious Weeds", typeChart: "NoxiousWeeds" }],
         baseStats: {
             hp: 162,
@@ -1470,7 +1476,7 @@ var loomians = {
         sAbility: ["Noxious Weeds"],
         weight: 81,
         height: 100,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Noxious Weeds", typeChart: "NoxiousWeeds" }],
         baseStats: {
             hp: 108,
@@ -1496,7 +1502,7 @@ var loomians = {
         sAbility: ["Mycotic"],
         weight: 111,
         height: 74,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 104,
             energy: 73,
@@ -1521,9 +1527,10 @@ var loomians = {
         types: ["Mind"],
         abilities: ["Enchant"],
         sAbility: ["Sharp Focus"],
+        gender: "Female",
         weight: 19,
         height: 45,
-        gender: ["Female"],
+        genders: ["Female"],
         baseStats: {
             hp: 79,
             energy: 91,
@@ -1551,7 +1558,7 @@ var loomians = {
         tier: "LC",
         weight: 15,
         height: 30,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 75,
             energy: 59,
@@ -1577,7 +1584,7 @@ var loomians = {
         sAbility: ["Lazy"],
         weight: 106,
         height: 61,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 107,
             energy: 87,
@@ -1605,7 +1612,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 19,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 60,
             energy: 55,
@@ -1630,7 +1637,7 @@ var loomians = {
         sAbility: ["Sharp Edges"],
         weight: 104,
         height: 62,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 90,
             energy: 90,
@@ -1653,11 +1660,12 @@ var loomians = {
         types: ["Spirit", "Brawler"],
         abilities: ["Sharp Claws"],
         sAbility: ["Adorable"],
+        otherForms: ["Phancub-Valentine"],
         finalEvo: false,
         tier: "LC",
         weight: 8,
         height: 26,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 46,
             energy: 60,
@@ -1680,11 +1688,12 @@ var loomians = {
         types: ["Spirit", "Brawler"],
         abilities: ["Ignorant"],
         sAbility: ["Clingy"],
+        baseSpecies: "Phancub",
         finalEvo: false,
         tier: "LC",
         weight: 8,
         height: 26,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 58,
             energy: 67,
@@ -1709,7 +1718,7 @@ var loomians = {
         sAbility: ["Terrifying"],
         weight: 95,
         height: 80,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 99,
             energy: 89,
@@ -1735,7 +1744,7 @@ var loomians = {
         sAbility: ["Bursting Seams"],
         weight: 73,
         height: 74,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 99,
             energy: 89,
@@ -1762,7 +1771,7 @@ var loomians = {
         tier: "LC",
         weight: 1,
         height: 38,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 45,
             energy: 60,
@@ -1788,7 +1797,7 @@ var loomians = {
         sAbility: ["Vengeance"],
         weight: 22,
         height: 59,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 65,
             energy: 89,
@@ -1816,7 +1825,7 @@ var loomians = {
         tier: "LC",
         weight: 6,
         height: 22,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Combustible", typeChart: "Combustible" }],
         baseStats: {
             hp: 50,
@@ -1845,7 +1854,7 @@ var loomians = {
         tier: "NFE",
         weight: 54,
         height: 35,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Combustible", typeChart: "Combustible" }],
         baseStats: {
             hp: 65,
@@ -1870,9 +1879,10 @@ var loomians = {
         types: ["Fire"],
         abilities: ["Combustible", "Scorching Skin"],
         sAbility: ["Pyro"],
+        otherForms: ["Eruptidon-Magmadire"],
         weight: 102,
         height: 105,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Combustible", typeChart: "Combustible" }],
         baseStats: {
             hp: 81,
@@ -1898,9 +1908,10 @@ var loomians = {
         ability: "Pyro Pro",
         soulMove: "Hellstorm",
         item: "Eruptiburst",
+        baseSpecies: "Eruptidon",
         weight: 102,
         height: 105,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 81,
             energy: 90,
@@ -1924,11 +1935,12 @@ var loomians = {
         types: ["Fire"],
         abilities: ["Volcanic", "Territorial"],
         sAbility: ["Combustible"],
+        otherForms: ["Craytal-Winter"],
         finalEvo: false,
         tier: "LC",
         weight: 11,
         height: 32,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Combustible", typeChart: "Combustible" }],
         baseStats: {
             hp: 76,
@@ -1952,11 +1964,12 @@ var loomians = {
         types: ["Ice", "Plant"],
         abilities: ["Chill", "Parting Gift"],
         sAbility: ["Regift"],
+        baseSpecies: "Craytal",
         finalEvo: false,
         tier: "LC",
         weight: 11,
         height: 32,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         formerNames: ["Craytal-Holiday"],
         icon: "craytal-holiday",
         baseStats: {
@@ -1981,9 +1994,10 @@ var loomians = {
         types: ["Fire"],
         abilities: ["Volcanic", "Scorching Skin"],
         sAbility: ["Combustible"],
+        otherForms: ["Krakaloa-Lavafiend"],
         weight: 155,
         height: 81,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Combustible", typeChart: "Combustible" }],
         baseStats: {
             hp: 95,
@@ -2009,9 +2023,10 @@ var loomians = {
         ability: "Heat Summon",
         soulMove: "Eruption",
         item: "Krakaburst",
+        baseSpecies: "Krakaloa",
         weight: 155,
         height: 81,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 115,
             energy: 125,
@@ -2038,7 +2053,7 @@ var loomians = {
         sAbility: ["Combustible"],
         weight: 107,
         height: 78,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Combustible", typeChart: "Combustible" }],
         baseStats: {
             hp: 81,
@@ -2065,7 +2080,7 @@ var loomians = {
         sAbility: ["Regift"],
         weight: 68,
         height: 81,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 128,
             energy: 101,
@@ -2093,7 +2108,7 @@ var loomians = {
         tier: "LC",
         weight: 15,
         height: 25,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 62,
             energy: 75,
@@ -2120,7 +2135,7 @@ var loomians = {
         tier: "NFE",
         weight: 77,
         height: 53,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 82,
             energy: 80,
@@ -2145,7 +2160,7 @@ var loomians = {
         sAbility: ["Resilience"],
         weight: 133,
         height: 101,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 99,
             energy: 100,
@@ -2169,11 +2184,13 @@ var loomians = {
         types: ["Simple"],
         abilities: ["Adorable", "Virtuoso"],
         sAbility: ["Tone Deaf"],
+        baseSpecies: "Cafnote-Male",
         finalEvo: false,
         tier: "LC",
+        gender: "Female",
         weight: 57,
         height: 49,
-        gender: ["Female"],
+        genders: ["Female"],
         baseStats: {
             hp: 60,
             energy: 60,
@@ -2196,11 +2213,12 @@ var loomians = {
         types: ["Simple"],
         abilities: ["Territorial", "Virtuoso"],
         sAbility: ["Brute Force"],
+        otherForms: ["Cafnote-Female"],
         finalEvo: false,
         tier: "LC",
         weight: 57,
         height: 49,
-        gender: ["Male"],
+        genders: ["Male"],
         baseStats: {
             hp: 60,
             energy: 60,
@@ -2225,7 +2243,7 @@ var loomians = {
         sAbility: ["Brute Force"],
         weight: 187,
         height: 70,
-        gender: ["Male"],
+        genders: ["Male"],
         baseStats: {
             hp: 92,
             energy: 79,
@@ -2248,9 +2266,10 @@ var loomians = {
         types: ["Simple"],
         abilities: ["Adorable", "Virtuoso"],
         sAbility: ["Tone Deaf"],
+        gender: "Female",
         weight: 146,
         height: 68,
-        gender: ["Female"],
+        genders: ["Female"],
         baseStats: {
             hp: 92,
             energy: 79,
@@ -2275,7 +2294,7 @@ var loomians = {
         sAbility: ["Baneful"],
         weight: 43,
         height: 40,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 70,
             energy: 80,
@@ -2298,9 +2317,10 @@ var loomians = {
         types: ["Spirit", "Ice"],
         abilities: ["Parting Gift", "Expertise"],
         sAbility: ["Power Jaw"],
+        otherForms: ["Icigool-Incarnate"],
         weight: 7,
         height: 43,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 95,
             energy: 69,
@@ -2325,9 +2345,10 @@ var loomians = {
         ability: "Party Trick",
         soulMove: "Frightful Surprise",
         item: "Iciburst",
+        baseSpecies: "Icigool",
         weight: 7,
         height: 43,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 105,
             energy: 99,
@@ -2356,7 +2377,7 @@ var loomians = {
         tier: "NFE",
         weight: 113,
         height: 55,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 88,
             energy: 60,
@@ -2385,14 +2406,14 @@ var loomians = {
         sAbility: ["Contact Curse"],
         weight: 166,
         height: 86,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
-            hp: 88,
+            hp: 98,
             energy: 100,
             attack: 55,
             defense: 55,
-            attackR: 120,
-            defenseR: 101,
+            attackR: 125,
+            defenseR: 111,
             speed: 106
         },
         movepool: [
@@ -2417,7 +2438,7 @@ var loomians = {
         tier: "LC",
         weight: 16,
         height: 15,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 32,
             energy: 60,
@@ -2442,7 +2463,7 @@ var loomians = {
         sAbility: ["Sharp Claws"],
         weight: 58,
         height: 65,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 55,
             energy: 76,
@@ -2469,7 +2490,7 @@ var loomians = {
         tier: "LC",
         weight: 32,
         height: 31,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         typeVariants: [{ ability: "Toxic Filter", typeChart: "ToxicFilter" }],
         baseStats: {
             hp: 62,
@@ -2494,9 +2515,10 @@ var loomians = {
         types: ["Metal", "Air"],
         abilities: ["Clutch", "Frail Armor"],
         sAbility: ["Toxic Filter"],
+        otherForms: ["Stratusoar-Jetwing"],
         weight: 221,
         height: 90,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         typeVariants: [{ ability: "Toxic Filter", typeChart: "ToxicFilter" }],
         baseStats: {
             hp: 100,
@@ -2522,9 +2544,10 @@ var loomians = {
         ability: "Turbulent",
         soulMove: "Airstrike",
         item: "Stratuburst",
+        baseSpecies: "Stratusoar",
         weight: 221,
         height: 90,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 100,
             energy: 100,
@@ -2552,7 +2575,7 @@ var loomians = {
         tier: "LC",
         weight: 29,
         height: 40,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 51,
             energy: 58,
@@ -2579,7 +2602,7 @@ var loomians = {
         sAbility: ["Handy"],
         weight: 180,
         height: 80,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 78,
             energy: 86,
@@ -2608,7 +2631,7 @@ var loomians = {
         tier: "LC",
         weight: 39,
         height: 42,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 53,
             energy: 67,
@@ -2635,7 +2658,7 @@ var loomians = {
         tier: "NFE",
         weight: 106,
         height: 71,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 77,
             energy: 77,
@@ -2660,7 +2683,7 @@ var loomians = {
         sAbility: ["Staunch"],
         weight: 405,
         height: 118,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 89,
             energy: 94,
@@ -2688,7 +2711,7 @@ var loomians = {
         tier: "LC",
         weight: 24,
         height: 28,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 58,
             energy: 55,
@@ -2714,7 +2737,7 @@ var loomians = {
         sAbility: ["Specialization"],
         weight: 193,
         height: 79,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         formerNames: ["Munchwheel"],
         icon: "munchwheel",
         baseStats: {
@@ -2744,7 +2767,7 @@ var loomians = {
         tier: "LC",
         weight: 11,
         height: 15,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 49,
             energy: 55,
@@ -2767,7 +2790,7 @@ var loomians = {
         tier: "NFE",
         weight: 24,
         height: 50,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 57,
             energy: 64,
@@ -2793,7 +2816,7 @@ var loomians = {
         sAbility: ["Clutch"],
         weight: 67,
         height: 74,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         typeVariants: [{ ability: "Hover", typeChart: "Hover" }],
         baseStats: {
             hp: 74,
@@ -2820,7 +2843,7 @@ var loomians = {
         sAbility: ["Clutch"],
         weight: 67,
         height: 74,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         icon: "gardrone",
         typeVariants: [{ ability: "Hover", typeChart: "Hover" }],
         baseStats: {
@@ -2848,7 +2871,7 @@ var loomians = {
         sAbility: ["Clutch"],
         weight: 67,
         height: 74,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         icon: "gardrone",
         typeVariants: [{ ability: "Hover", typeChart: "Hover" }],
         baseStats: {
@@ -2876,7 +2899,7 @@ var loomians = {
         sAbility: ["Clutch"],
         weight: 67,
         height: 74,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         icon: "gardrone",
         typeVariants: [{ ability: "Hover", typeChart: "Hover" }],
         baseStats: {
@@ -2907,7 +2930,7 @@ var loomians = {
         tier: "LC",
         weight: 9,
         height: 25,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 51,
             energy: 51,
@@ -2933,7 +2956,7 @@ var loomians = {
         sAbility: ["Power Jaw"],
         weight: 43,
         height: 54,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 78,
             energy: 84,
@@ -2961,7 +2984,7 @@ var loomians = {
         tier: "LC",
         weight: 7,
         height: 17,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 48,
             energy: 54,
@@ -2987,7 +3010,7 @@ var loomians = {
         sAbility: ["Quick Recovery"],
         weight: 63,
         height: 99,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 95,
             energy: 79,
@@ -3015,7 +3038,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 23,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 64,
             energy: 84,
@@ -3041,9 +3064,10 @@ var loomians = {
         types: ["Ancient", "Water"],
         abilities: ["Combative", "Bitter Touch"],
         sAbility: ["Contact Curse"],
+        otherForms: ["Skelic-Seascourge"],
         weight: 34,
         height: 76,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 89,
             energy: 100,
@@ -3070,9 +3094,10 @@ var loomians = {
         ability: "Rain Rush",
         soulMove: "Heedless Rush",
         item: "Skeliburst",
+        baseSpecies: "Skelic",
         weight: 34,
         height: 76,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 109,
             energy: 100,
@@ -3102,7 +3127,7 @@ var loomians = {
         tier: "LC",
         weight: 6,
         height: 20,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 73,
             energy: 68,
@@ -3126,9 +3151,10 @@ var loomians = {
         types: ["Ancient", "Electric"],
         abilities: ["Ambush", "Driven"],
         sAbility: ["Overcharged"],
+        otherForms: ["Joltooth-Thunderking"],
         weight: 62,
         height: 61,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 94,
             energy: 89,
@@ -3153,9 +3179,10 @@ var loomians = {
         ability: "Royal Decree",
         soulMove: "Fulgur Fangs",
         item: "Joltburst",
+        baseSpecies: "Joltooth",
         weight: 62,
         height: 61,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 94,
             energy: 89,
@@ -3184,7 +3211,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 16,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 58,
             energy: 74,
@@ -3211,7 +3238,7 @@ var loomians = {
         sAbility: ["Power Napper"],
         weight: 39,
         height: 74,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 84,
             energy: 95,
@@ -3240,7 +3267,7 @@ var loomians = {
         tier: "LC",
         weight: 10,
         height: 26,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 51,
             energy: 63,
@@ -3266,7 +3293,7 @@ var loomians = {
         sAbility: ["Surrogate"],
         weight: 31,
         height: 52,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 66,
             energy: 86,
@@ -3295,7 +3322,7 @@ var loomians = {
         tier: "LC",
         weight: 25,
         height: 37,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Woodsman", typeChart: "Woodsman" }],
         baseStats: {
             hp: 63,
@@ -3324,7 +3351,7 @@ var loomians = {
         sAbility: ["Woodsman"],
         weight: 102,
         height: 103,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Woodsman", typeChart: "Woodsman" }],
         baseStats: {
             hp: 119,
@@ -3355,7 +3382,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 44,
             energy: 55,
@@ -3383,7 +3410,7 @@ var loomians = {
         tier: "NFE",
         weight: 16,
         height: 31,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 59,
             energy: 72,
@@ -3410,7 +3437,7 @@ var loomians = {
         sAbility: ["Sly"],
         weight: 55,
         height: 56,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 99,
             energy: 86,
@@ -3439,7 +3466,7 @@ var loomians = {
         tier: "LC",
         weight: 8,
         height: 21,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 75,
             energy: 54,
@@ -3465,7 +3492,7 @@ var loomians = {
         sAbility: ["Baneful"],
         weight: 14,
         height: 29,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 93,
             energy: 80,
@@ -3491,7 +3518,7 @@ var loomians = {
         sAbility: ["High Explosive"],
         weight: 34,
         height: 30,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 96,
             energy: 88,
@@ -3519,7 +3546,7 @@ var loomians = {
         tier: "LC",
         weight: 7,
         height: 25,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 46,
             energy: 60,
@@ -3547,7 +3574,7 @@ var loomians = {
         tier: "NFE",
         weight: 13,
         height: 40,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 58,
             energy: 71,
@@ -3573,7 +3600,7 @@ var loomians = {
         sAbility: ["Devious"],
         weight: 28,
         height: 65,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 87,
             energy: 89,
@@ -3601,7 +3628,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 14,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Aqua Body", typeChart: "AquaBody" }],
         baseStats: {
             hp: 40,
@@ -3630,7 +3657,7 @@ var loomians = {
         tier: "NFE",
         weight: 26,
         height: 28,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Aqua Body", typeChart: "AquaBody" }],
         baseStats: {
             hp: 60,
@@ -3657,7 +3684,7 @@ var loomians = {
         sAbility: ["Aqua Body"],
         weight: 57,
         height: 55,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Aqua Body", typeChart: "AquaBody" }],
         baseStats: {
             hp: 60,
@@ -3686,7 +3713,7 @@ var loomians = {
         tier: "LC",
         weight: 29,
         height: 17,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 59,
             energy: 69,
@@ -3713,7 +3740,7 @@ var loomians = {
         tier: "NFE",
         weight: 147,
         height: 38,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 74,
             energy: 80,
@@ -3738,7 +3765,7 @@ var loomians = {
         sAbility: ["Vigorous"],
         weight: 348,
         height: 68,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 103,
             energy: 96,
@@ -3765,7 +3792,7 @@ var loomians = {
         tier: "LC",
         weight: 7,
         height: 16,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 52,
             energy: 67,
@@ -3788,9 +3815,10 @@ var loomians = {
         types: ["Fire"],
         abilities: ["Caddie", "Madcap"],
         sAbility: ["Sweet Touch"],
+        otherForms: ["Hoganosh-Atomic"],
         weight: 40,
         height: 51,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 84,
             energy: 88,
@@ -3814,9 +3842,10 @@ var loomians = {
         ability: "Gorge",
         soulMove: "Meltdown",
         item: "Noshburst",
+        baseSpecies: "Hoganosh",
         weight: 40,
         height: 51,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 89,
             energy: 93,
@@ -3844,7 +3873,7 @@ var loomians = {
         tier: "LC",
         weight: 6,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 51,
             energy: 60,
@@ -3872,7 +3901,7 @@ var loomians = {
         tier: "NFE",
         weight: 20,
         height: 38,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 58,
             energy: 84,
@@ -3898,7 +3927,7 @@ var loomians = {
         sAbility: ["Shakedown"],
         weight: 66,
         height: 53,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 71,
             energy: 90,
@@ -3927,7 +3956,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 14,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Hard Candy", typeChart: "HardCandy" }],
         baseStats: {
             hp: 47,
@@ -3955,7 +3984,7 @@ var loomians = {
         tier: "NFE",
         weight: 6,
         height: 35,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Hard Candy", typeChart: "HardCandy" }],
         baseStats: {
             hp: 55,
@@ -3981,7 +4010,7 @@ var loomians = {
         sAbility: ["Sugar Rush"],
         weight: 15,
         height: 38,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Hard Candy", typeChart: "HardCandy" }],
         baseStats: {
             hp: 72,
@@ -4010,7 +4039,7 @@ var loomians = {
         tier: "LC",
         weight: 1,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 44,
             energy: 52,
@@ -4039,7 +4068,7 @@ var loomians = {
         tier: "NFE",
         weight: 2,
         height: 31,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 56,
             energy: 79,
@@ -4066,7 +4095,7 @@ var loomians = {
         sAbility: ["Vigilant"],
         weight: 3,
         height: 45,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 72,
             energy: 90,
@@ -4094,7 +4123,7 @@ var loomians = {
         tier: "LC",
         weight: 15,
         height: 28,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 49,
             energy: 60,
@@ -4117,7 +4146,7 @@ var loomians = {
         sAbility: ["Boneheaded"],
         weight: 105,
         height: 68,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 92,
             energy: 85,
@@ -4142,7 +4171,7 @@ var loomians = {
         sAbility: ["Finesse"],
         weight: 86,
         height: 83,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 50,
             energy: 80,
@@ -4167,7 +4196,7 @@ var loomians = {
         sAbility: ["Devious"],
         weight: 97,
         height: 69,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 78,
             energy: 83,
@@ -4192,7 +4221,7 @@ var loomians = {
         sAbility: ["Turbulent"],
         weight: 91,
         height: 73,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 70,
             energy: 92,
@@ -4217,7 +4246,7 @@ var loomians = {
         sAbility: ["Baneful"],
         weight: 110,
         height: 77,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 83,
             energy: 90,
@@ -4243,7 +4272,7 @@ var loomians = {
         sAbility: ["Ace"],
         weight: 156,
         height: 81,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 104,
             energy: 79,
@@ -4268,7 +4297,7 @@ var loomians = {
         sAbility: ["Sweet Aroma"],
         weight: 19,
         height: 38,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 69,
             energy: 100,
@@ -4294,7 +4323,7 @@ var loomians = {
         sAbility: ["Resilience"],
         weight: 19,
         height: 38,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Insulated", typeChart: "Insulated" }],
         baseStats: {
             hp: 91,
@@ -4320,7 +4349,7 @@ var loomians = {
         sAbility: ["Quick Recovery"],
         weight: 19,
         height: 38,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Fanning Flame", typeChart: "FanningFlame" }],
         baseStats: {
             hp: 119,
@@ -4346,7 +4375,7 @@ var loomians = {
         sAbility: ["Luck of The Sea"],
         weight: 70,
         height: 63,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Hydrate", typeChart: "Hydrate" }],
         baseStats: {
             hp: 80,
@@ -4375,7 +4404,7 @@ var loomians = {
         tier: "LC",
         weight: 17,
         height: 14,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 34,
             energy: 70,
@@ -4403,7 +4432,7 @@ var loomians = {
         tier: "NFE",
         weight: 40,
         height: 26,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 66,
             energy: 80,
@@ -4430,7 +4459,7 @@ var loomians = {
         sAbility: ["Combative"],
         weight: 166,
         height: 80,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 87,
             energy: 90,
@@ -4457,7 +4486,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 18,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 61,
             energy: 0,
@@ -4484,7 +4513,7 @@ var loomians = {
         tier: "NFE",
         weight: 13,
         height: 43,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 81,
             energy: 0,
@@ -4509,7 +4538,7 @@ var loomians = {
         ability: "Life Force",
         weight: 78,
         height: 77,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 116,
             energy: 0,
@@ -4537,7 +4566,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 18,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 15,
             energy: 71,
@@ -4562,7 +4591,7 @@ var loomians = {
         tier: "NFE",
         weight: 4,
         height: 18,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 48,
             energy: 81,
@@ -4587,7 +4616,7 @@ var loomians = {
         sAbility: ["Glide"],
         weight: 4,
         height: 18,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 81,
             energy: 92,
@@ -4614,7 +4643,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 23,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 68,
             energy: 60,
@@ -4641,7 +4670,7 @@ var loomians = {
         tier: "NFE",
         weight: 10,
         height: 27,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 59,
             energy: 79,
@@ -4666,7 +4695,7 @@ var loomians = {
         sAbility: ["Marksman"],
         weight: 21,
         height: 66,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 50,
             energy: 89,
@@ -4693,7 +4722,7 @@ var loomians = {
         tier: "LC",
         weight: 8,
         height: 17,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 44,
             energy: 59,
@@ -4720,7 +4749,7 @@ var loomians = {
         tier: "NFE",
         weight: 22,
         height: 40,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 71,
             energy: 70,
@@ -4745,7 +4774,7 @@ var loomians = {
         sAbility: ["Quick Recovery"],
         weight: 135,
         height: 78,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 91,
             energy: 80,
@@ -4772,7 +4801,7 @@ var loomians = {
         tier: "LC",
         weight: 3,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 61,
             energy: 66,
@@ -4795,11 +4824,10 @@ var loomians = {
         types: ["Water", "Plant"],
         abilities: ["Conspire", "Bully"],
         sAbility: ["Sly"],
-        finalEvo: false,
         tier: "NFE",
         weight: 83,
         height: 87,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 72,
             energy: 79,
@@ -4826,7 +4854,7 @@ var loomians = {
         tier: "LC",
         weight: 7,
         height: 17,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 43,
             energy: 50,
@@ -4850,7 +4878,7 @@ var loomians = {
         sAbility: ["Ambush"],
         weight: 47,
         height: 51,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 68,
             energy: 97,
@@ -4876,7 +4904,7 @@ var loomians = {
         tier: "LC",
         weight: 52,
         height: 28,
-        gender: ["Genderless"],
+        genders: ["Genderless"],
         baseStats: {
             hp: 82,
             energy: 77,
@@ -4901,7 +4929,7 @@ var loomians = {
         sAbility: ["Frenzy"],
         weight: 290,
         height: 66,
-        gender: ["Genderless"],
+        genders: ["Genderless"],
         baseStats: {
             hp: 120,
             energy: 87,
@@ -4928,7 +4956,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 10,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 66,
             energy: 85,
@@ -4953,7 +4981,7 @@ var loomians = {
         sAbility: ["Repugnant"],
         weight: 17,
         height: 14,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 100,
             energy: 100,
@@ -4980,7 +5008,7 @@ var loomians = {
         tier: "LC",
         weight: 1,
         height: 8,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 42,
             energy: 77,
@@ -5007,7 +5035,7 @@ var loomians = {
         tier: "NFE",
         weight: 5,
         height: 20,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 75,
             energy: 88,
@@ -5032,7 +5060,7 @@ var loomians = {
         sAbility: ["Incandescent"],
         weight: 30,
         height: 57,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 100,
             energy: 99,
@@ -5060,7 +5088,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 11,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 70,
             energy: 57,
@@ -5086,7 +5114,7 @@ var loomians = {
         sAbility: ["Confidence"],
         weight: 29,
         height: 50,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 110,
             energy: 90,
@@ -5114,7 +5142,7 @@ var loomians = {
         tier: "LC",
         weight: 2,
         height: 9,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 45,
             energy: 65,
@@ -5141,7 +5169,7 @@ var loomians = {
         sAbility: ["Shakedown"],
         weight: 22,
         height: 44,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 90,
             energy: 93,
@@ -5166,7 +5194,7 @@ var loomians = {
         ability: "Two Face",
         weight: 1,
         height: 10,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 64,
             energy: 64,
@@ -5188,7 +5216,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 14,
-        gender: ["Female"],
+        genders: ["Female"],
         baseStats: {
             hp: 65,
             energy: 70,
@@ -5213,7 +5241,7 @@ var loomians = {
         sAbility: ["Persistence"],
         weight: 33,
         height: 62,
-        gender: ["Female"],
+        genders: ["Female"],
         baseStats: {
             hp: 97,
             energy: 91,
@@ -5241,7 +5269,7 @@ var loomians = {
         tier: "LC",
         weight: 9,
         height: 19,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 51,
             energy: 55,
@@ -5267,7 +5295,7 @@ var loomians = {
         sAbility: ["Shakedown"],
         weight: 110,
         height: 70,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 112,
             energy: 99,
@@ -5291,7 +5319,7 @@ var loomians = {
         ability: "Appetite",
         weight: 9,
         height: 34,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 65,
             energy: 100,
@@ -5317,7 +5345,7 @@ var loomians = {
         tier: "LC",
         weight: 8,
         height: 27,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 39,
             energy: 53,
@@ -5343,7 +5371,7 @@ var loomians = {
         sAbility: ["Viscid"],
         weight: 76,
         height: 86,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 79,
             energy: 88,
@@ -5371,7 +5399,7 @@ var loomians = {
         tier: "LC",
         weight: 12,
         height: 30,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Noxious Weeds", typeChart: "NoxiousWeeds" }],
         baseStats: {
             hp: 46,
@@ -5398,7 +5426,7 @@ var loomians = {
         sAbility: ["Glutton"],
         weight: 40,
         height: 67,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Noxious Weeds", typeChart: "NoxiousWeeds" }],
         baseStats: {
             hp: 77,
@@ -5427,7 +5455,7 @@ var loomians = {
         tier: "LC",
         weight: 21,
         height: 33,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Insulated", typeChart: "Insulated" }],
         baseStats: {
             hp: 52,
@@ -5458,7 +5486,7 @@ var loomians = {
         tier: "NFE",
         weight: 23,
         height: 36,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Insulated", typeChart: "Insulated" }],
         baseStats: {
             hp: 67,
@@ -5485,11 +5513,10 @@ var loomians = {
         types: ["Plant"],
         abilities: ["Sharp Edges", "Insulated"],
         sAbility: ["Anomaly"],
-        finalEvo: false,
         tier: "NFE",
         weight: 171,
         height: 119,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Insulated", typeChart: "Insulated" }],
         baseStats: {
             hp: 81,
@@ -5521,7 +5548,7 @@ var loomians = {
         tier: "LC",
         weight: 25,
         height: 37,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 54,
             energy: 78,
@@ -5547,7 +5574,7 @@ var loomians = {
         sAbility: ["Mystery Toxins"],
         weight: 144,
         height: 86,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 123,
             energy: 95,
@@ -5574,7 +5601,7 @@ var loomians = {
         tier: "LC",
         weight: 15,
         height: 28,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 54,
             energy: 50,
@@ -5602,7 +5629,7 @@ var loomians = {
         tier: "NFE",
         weight: 31,
         height: 52,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 72,
             energy: 72,
@@ -5626,9 +5653,10 @@ var loomians = {
         types: ["Dark"],
         abilities: ["Resentful", "Devious"],
         sAbility: ["Handy"],
+        otherForms: ["Imperior-Archfiend"],
         weight: 66,
         height: 77,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         icon: "imperior-archfiend",
         baseStats: {
             hp: 97,
@@ -5655,9 +5683,10 @@ var loomians = {
         ability: "Ace",
         soulMove: "Last Laugh",
         item: "Imperiburst",
+        baseSpecies: "Imperior",
         weight: 66,
         height: 77,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 97,
             energy: 91,
@@ -5685,7 +5714,7 @@ var loomians = {
         tier: "LC",
         weight: 1,
         height: 7,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 25,
             energy: 50,
@@ -5709,7 +5738,7 @@ var loomians = {
         ability: "Festive Spirit",
         weight: 7,
         height: 25,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 65,
             energy: 110,
@@ -5736,7 +5765,7 @@ var loomians = {
         tier: "LC",
         weight: 10,
         height: 30,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 49,
             energy: 57,
@@ -5760,7 +5789,7 @@ var loomians = {
         sAbility: ["Mysterious Cloak"],
         weight: 74,
         height: 90,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 78,
             energy: 93,
@@ -5787,7 +5816,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 18,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 67,
             energy: 62,
@@ -5814,7 +5843,7 @@ var loomians = {
         tier: "NFE",
         weight: 13,
         height: 35,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 86,
             energy: 78,
@@ -5837,9 +5866,10 @@ var loomians = {
         types: ["Dark", "Air"],
         abilities: ["Vivid Sight", "Staunch"],
         sAbility: ["Vicious"],
+        otherForms: ["Dreggodyne-Tempereign"],
         weight: 146,
         height: 92,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 96,
             energy: 92,
@@ -5864,9 +5894,10 @@ var loomians = {
         ability: "Remorseless",
         soulMove: "Egg Onslaught",
         item: "Dreggoburst",
+        baseSpecies: "Dreggodyne",
         weight: 146,
         height: 92,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 96,
             energy: 92,
@@ -5894,7 +5925,7 @@ var loomians = {
         tier: "LC",
         weight: 1,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 25,
             energy: 61,
@@ -5922,7 +5953,7 @@ var loomians = {
         tier: "NFE",
         weight: 4,
         height: 31,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 42,
             energy: 81,
@@ -5949,7 +5980,7 @@ var loomians = {
         sAbility: ["Reaper"],
         weight: 5,
         height: 49,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 56,
             energy: 101,
@@ -5978,7 +6009,7 @@ var loomians = {
         tier: "LC",
         weight: 20,
         height: 19,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 37,
             energy: 67,
@@ -6007,7 +6038,7 @@ var loomians = {
         tier: "NFE",
         weight: 40,
         height: 45,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 56,
             energy: 77,
@@ -6034,7 +6065,7 @@ var loomians = {
         sAbility: ["Blistering Heat"],
         weight: 296,
         height: 76,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 80,
             energy: 87,
@@ -6061,7 +6092,8 @@ var loomians = {
         sAbility: ["Chill"],
         weight: 96,
         height: 57,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
+        formerNames: ["Iron Fumble"],
         baseStats: {
             hp: 69,
             energy: 85,
@@ -6080,25 +6112,6 @@ var loomians = {
         ]
     },
 
-    'iron fumble': {
-        name: "Iron Fumble",
-        number: 140,
-        types: ["Ice", "Metal"],
-        abilities: ["Shakedown", "Sugar Rush"],
-        sAbility: ["Chill"],
-        weight: 96,
-        height: 57,
-        baseStats: {
-            hp: 69,
-            energy: 85,
-            attack: 42,
-            defense: 97,
-            attackR: 94,
-            defenseR: 62,
-            speed: 76
-        }
-    },
-
     llamba: {
         name: "Llamba",
         number: 140,
@@ -6109,7 +6122,7 @@ var loomians = {
         tier: "LC",
         weight: 11,
         height: 28,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Wholesome", typeChart: "Wholesome" }],
         baseStats: {
             hp: 59,
@@ -6138,7 +6151,7 @@ var loomians = {
         tier: "NFE",
         weight: 40,
         height: 55,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Wholesome", typeChart: "Wholesome" }],
         baseStats: {
             hp: 76,
@@ -6166,7 +6179,7 @@ var loomians = {
         sAbility: ["Wholesome"],
         weight: 93,
         height: 80,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Wholesome", typeChart: "Wholesome" }],
         baseStats: {
             hp: 92,
@@ -6195,7 +6208,7 @@ var loomians = {
         tier: "LC",
         weight: 8,
         height: 21,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 45,
             energy: 100,
@@ -6220,7 +6233,7 @@ var loomians = {
         sAbility: ["Trader"],
         weight: 39,
         height: 62,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 75,
             energy: 150,
@@ -6246,7 +6259,7 @@ var loomians = {
         tier: "LC",
         weight: 7,
         height: 25,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 75,
             energy: 43,
@@ -6273,7 +6286,7 @@ var loomians = {
         ability: "One of Many",
         weight: 35,
         height: 79,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 105,
             energy: 83,
@@ -6303,7 +6316,7 @@ var loomians = {
         tier: "LC",
         weight: 3,
         height: 14,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 35,
             energy: 48,
@@ -6327,7 +6340,7 @@ var loomians = {
         sAbility: ["Razor Sharp"],
         weight: 20,
         height: 37,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 60,
             energy: 90,
@@ -6353,7 +6366,7 @@ var loomians = {
         tier: "LC",
         weight: 6,
         height: 18,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 79,
             energy: 90,
@@ -6378,7 +6391,7 @@ var loomians = {
         sAbility: ["Mesmerizing"],
         weight: 34,
         height: 50,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 115,
             energy: 90,
@@ -6406,7 +6419,7 @@ var loomians = {
         tier: "NFE",
         weight: 1,
         height: 7,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 10,
             energy: 72,
@@ -6431,7 +6444,7 @@ var loomians = {
         sAbility: ["Viscious"],
         weight: 10,
         height: 33,
-        gender: ["Female"],
+        genders: ["Female"],
         baseStats: {
             hp: 50,
             energy: 82,
@@ -6457,7 +6470,7 @@ var loomians = {
         sAbility: ["Viscious"],
         weight: 13,
         height: 37,
-        gender: ["Male"],
+        genders: ["Male"],
         baseStats: {
             hp: 50,
             energy: 82,
@@ -6486,7 +6499,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Sponge", typeChart: "Sponge" }],
         baseStats: {
             hp: 63,
@@ -6511,7 +6524,7 @@ var loomians = {
         sAbility: ["Sponge"],
         weight: 29,
         height: 42,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Sponge", typeChart: "Sponge" }],
         baseStats: {
             hp: 88,
@@ -6539,7 +6552,7 @@ var loomians = {
         tier: "LC",
         weight: 1,
         height: 20,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         typeVariants: [{ ability: "Reflective", typeChart: "Reflective" }],
         baseStats: {
             hp: 10,
@@ -6567,7 +6580,7 @@ var loomians = {
         sAbility: ["Analyze"],
         weight: 24,
         height: 71,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         typeVariants: [{ ability: "Reflective", typeChart: "Reflective" }],
         baseStats: {
             hp: 50,
@@ -6595,7 +6608,7 @@ var loomians = {
         sAbility: ["Foresight"],
         weight: 34,
         height: 59,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 77,
             energy: 92,
@@ -6622,7 +6635,7 @@ var loomians = {
         sAbility: ["Petrifying"],
         weight: 106,
         height: 77,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 104,
             energy: 86,
@@ -6650,7 +6663,7 @@ var loomians = {
         tier: "LC",
         weight: 30,
         height: 32,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 40,
             energy: 61,
@@ -6677,7 +6690,7 @@ var loomians = {
         tier: "NFE",
         weight: 85,
         height: 65,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 52,
             energy: 78,
@@ -6701,9 +6714,10 @@ var loomians = {
         types: ["Ice", "Dark"],
         abilities: ["Ravenous", "Battle Armor"],
         sAbility: ["Designated Chompers"],
+        otherForms: ["Kramboss-Frostshackled"],
         weight: 130,
         height: 81,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 79,
             energy: 98,
@@ -6728,6 +6742,7 @@ var loomians = {
         ability: "Metallic",
         soulMove: "Ruthless Feast",
         item: "Kramburst",
+        baseSpecies: "Kramboss",
         weight: 130,
         height: 81,
         baseStats: {
@@ -6750,7 +6765,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 21,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Prismatic", typeChart: "Prismatic" }],
         baseStats: {
             hp: 56,
@@ -6776,7 +6791,7 @@ var loomians = {
         sAbility: ["Prismatic"],
         weight: 89,
         height: 79,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Prismatic", typeChart: "Prismatic" }],
         baseStats: {
             hp: 98,
@@ -6805,7 +6820,7 @@ var loomians = {
         tier: "LC",
         weight: 2,
         height: 29,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Hydro Vortex", typeChart: "HydroVortex" }],
         baseStats: {
             hp: 64,
@@ -6832,7 +6847,7 @@ var loomians = {
         sAbility: ["Pluvial"],
         weight: 5,
         height: 59,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Hydro Vortex", typeChart: "HydroVortex" }],
         baseStats: {
             hp: 91,
@@ -6861,7 +6876,7 @@ var loomians = {
         tier: "LC",
         weight: 2,
         height: 31,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 69,
             energy: 62,
@@ -6888,7 +6903,7 @@ var loomians = {
         sAbility: ["Virtuoso"],
         weight: 13,
         height: 47,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 113,
             energy: 80,
@@ -6918,7 +6933,7 @@ var loomians = {
         tier: "LC",
         weight: 1,
         height: 15,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 41,
             energy: 62,
@@ -6943,7 +6958,7 @@ var loomians = {
         sAbility: ["Sendoff"],
         weight: 7,
         height: 40,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 68,
             energy: 80,
@@ -6970,7 +6985,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 62,
             energy: 62,
@@ -6995,7 +7010,7 @@ var loomians = {
         sAbility: ["Devious"],
         weight: 32,
         height: 63,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 93,
             energy: 80,
@@ -7022,7 +7037,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 14,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 53,
             energy: 46,
@@ -7042,7 +7057,7 @@ var loomians = {
         sAbility: ["Viscid"],
         weight: 54,
         height: 51,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 106,
             energy: 82,
@@ -7066,7 +7081,7 @@ var loomians = {
         sAbility: ["Viscid"],
         weight: 45,
         height: 53,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 106,
             energy: 82,
@@ -7092,7 +7107,7 @@ var loomians = {
         tier: "LC",
         weight: 26,
         height: 26,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 47,
             energy: 57,
@@ -7119,7 +7134,7 @@ var loomians = {
         tier: "NFE",
         weight: 62,
         height: 56,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 61,
             energy: 69,
@@ -7144,7 +7159,7 @@ var loomians = {
         sAbility: ["Tumultuous"],
         weight: 252,
         height: 110,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 82,
             energy: 87,
@@ -7171,7 +7186,7 @@ var loomians = {
         tier: "LC",
         weight: 25,
         height: 26,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 47,
             energy: 57,
@@ -7198,7 +7213,7 @@ var loomians = {
         tier: "NFE",
         weight: 60,
         height: 64,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 61,
             energy: 69,
@@ -7223,7 +7238,7 @@ var loomians = {
         sAbility: ["Brutal Wrath"],
         weight: 289,
         height: 116,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 82,
             energy: 87,
@@ -7250,7 +7265,7 @@ var loomians = {
         tier: "LC",
         weight: 5,
         height: 37,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 43,
             energy: 60,
@@ -7279,7 +7294,7 @@ var loomians = {
         tier: "NFE",
         weight: 12,
         height: 39,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 66,
             energy: 93,
@@ -7306,7 +7321,7 @@ var loomians = {
         sAbility: ["Charged Arc"],
         weight: 48,
         height: 69,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 86,
             energy: 93,
@@ -7335,7 +7350,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 15,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 43,
             energy: 64,
@@ -7361,7 +7376,7 @@ var loomians = {
         sAbility: ["Expertise"],
         weight: 13,
         height: 32,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 68,
             energy: 97,
@@ -7390,7 +7405,7 @@ var loomians = {
         tier: "LC",
         weight: 3,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Hydrate", typeChart: "Hydrate" }],
         baseStats: {
             hp: 50,
@@ -7418,7 +7433,7 @@ var loomians = {
         sAbility: ["Hydrate"],
         weight: 15,
         height: 40,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Hydrate", typeChart: "Hydrate" }],
         baseStats: {
             hp: 86,
@@ -7448,7 +7463,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 41,
             energy: 45,
@@ -7472,7 +7487,7 @@ var loomians = {
         sAbility: ["Berserk"],
         weight: 17,
         height: 41,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 97,
             energy: 89,
@@ -7499,7 +7514,7 @@ var loomians = {
         tier: "LC",
         weight: 2,
         height: 8,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Raging Fire", typeChart: "RagingFire" }],
         baseStats: {
             hp: 40,
@@ -7526,7 +7541,7 @@ var loomians = {
         sAbility: ["Devious"],
         weight: 8,
         height: 25,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Raging Fire", typeChart: "RagingFire" }],
         baseStats: {
             hp: 85,
@@ -7555,7 +7570,7 @@ var loomians = {
         tier: "LC",
         weight: 86,
         height: 35,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 48,
             energy: 43,
@@ -7581,7 +7596,7 @@ var loomians = {
         sAbility: ["Seize"],
         weight: 339,
         height: 86,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 84,
             energy: 73,
@@ -7609,7 +7624,7 @@ var loomians = {
         tier: "LC",
         weight: 4,
         height: 13,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 40,
             energy: 58,
@@ -7634,7 +7649,7 @@ var loomians = {
         sAbility: ["Virtuoso"],
         weight: 11,
         height: 32,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 80,
             energy: 79,
@@ -7662,7 +7677,7 @@ var loomians = {
         tier: "LC",
         weight: 7,
         height: 15,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 29,
             energy: 35,
@@ -7688,7 +7703,7 @@ var loomians = {
         sAbility: ["Elusive"],
         weight: 85,
         height: 113,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 98,
             energy: 70,
@@ -7716,7 +7731,7 @@ var loomians = {
         tier: "LC",
         weight: 11,
         height: 37,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 30,
             energy: 30,
@@ -7743,7 +7758,7 @@ var loomians = {
         sAbility: ["Toxic Sac"],
         weight: 25,
         height: 86,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 83,
             energy: 83,
@@ -7772,7 +7787,7 @@ var loomians = {
         tier: "LC",
         weight: 6,
         height: 21,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 54,
             energy: 75,
@@ -7798,7 +7813,7 @@ var loomians = {
         sAbility: ["Handy"],
         weight: 31,
         height: 42,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 108,
             energy: 96,
@@ -7872,6 +7887,7 @@ var loomians = {
     erspring: {
         name: "Erspring",
         types: ["Simple"],
+        otherForms: ["Erspring-Springpop"],
         weight: 26,
         height: 67,
         baseStats: {
@@ -7885,13 +7901,35 @@ var loomians = {
         }
     },
 
+    'erspring-springpop': {
+        name: "Erspring-Springpop",
+        types: ["Simple"],
+        ability: "Packed Punch",
+        soulMove: "Spring-Loaded Smash",
+        item: "Springburst",
+        baseSpecies: "Erspring",
+        weight: 26,
+        height: 67,
+        baseStats: {
+            hp: 115,
+            energy: 99,
+            attack: 106,
+            defense: 106,
+            attackR: 54,
+            defenseR: 92,
+            speed: 74
+        }
+    },
+
     'wolkin-metal': {
         name: "Wolkin-Metal",
         types: ["Simple", "Metal"],
+        otherForms: ["Wolkin-Ice"],
         finalEvo: false,
         tier: "NFE",
         weight: 10,
         height: 25,
+        icon: "wolkin",
         baseStats: {
             hp: 33,
             energy: 61,
@@ -7906,10 +7944,12 @@ var loomians = {
     'wolkin-ice': {
         name: "Wolkin-Ice",
         types: ["Simple", "Ice"],
+        baseSpecies: "Wolkin-Metal",
         finalEvo: false,
         tier: "NFE",
         weight: 10,
         height: 25,
+        icon: "wolkin",
         baseStats: {
             hp: 33,
             energy: 61,
@@ -7924,8 +7964,10 @@ var loomians = {
     'fenreign-metal': {
         name: "Fenreign-Metal",
         types: ["Metal", "Simple"],
+        otherForms: ["Fenreign-Ice", "Fenreign-Solmane", "Fenreign-Lunamane"],
         weight: 24,
         height: 51,
+        icon: "fenreign",
         baseStats: {
             hp: 67,
             energy: 78,
@@ -7937,11 +7979,33 @@ var loomians = {
         }
     },
 
+    'fenreign-solmane': {
+        name: "Fenreign-Solmane",
+        types: ["Metal", "Light"],
+        ability: "Illuminate",
+        soulMove: "Steelspine Surge",
+        item: "Fenburst M",
+        baseSpecies: "Fenreign-Metal",
+        weight: 24,
+        height: 51,
+        baseStats: {
+            hp: 87,
+            energy: 78,
+            attack: 130,
+            defense: 119,
+            attackR: 54,
+            defenseR: 64,
+            speed: 117
+        }
+    },
+
     'fenreign-ice': {
         name: "Fenreign-Ice",
         types: ["Ice", "Simple"],
+        baseSpecies: "Fenreign-Metal",
         weight: 24,
         height: 51,
+        icon: "fenreign",
         baseStats: {
             hp: 67,
             energy: 78,
@@ -7950,6 +8014,26 @@ var loomians = {
             attackR: 54,
             defenseR: 64,
             speed: 102
+        }
+    },
+
+    'fenreign-lunamane': {
+        name: "Fenreign-Lunamane",
+        types: ["Ice", "Dark"],
+        ability: "Overshadow",
+        soulMove: "Frostspine Surge",
+        item: "Fenburst I",
+        baseSpecies: "Fenreign-Metal",
+        weight: 24,
+        height: 51,
+        baseStats: {
+            hp: 87,
+            energy: 78,
+            attack: 130,
+            defense: 119,
+            attackR: 54,
+            defenseR: 64,
+            speed: 117
         }
     },
 
@@ -8110,6 +8194,7 @@ var loomians = {
     regaliant: {
         name: "Regaliant",
         types: ["Bug", "Metal"],
+        gender: "Female",
         weight: 30,
         height: 51,
         baseStats: {
@@ -8180,6 +8265,7 @@ var loomians = {
         types: ["Bug"],
         finalEvo: false,
         tier: "NFE",
+        gender: "Female",
         weight: 8,
         height: 26,
         baseStats: {
@@ -8196,6 +8282,7 @@ var loomians = {
     skirmapod: {
         name: "Skirmapod",
         types: ["Bug", "Brawler"],
+        gender: "Female",
         weight: 38,
         height: 58,
         baseStats: {
@@ -8286,11 +8373,11 @@ var loomians = {
         height: 49,
         baseStats: {
             hp: 145,
-            energy: 110,
-            attack: 35,
-            defense: 35,
+            energy: 95,
+            attack: 25,
+            defense: 50,
             attackR: 79,
-            defenseR: 118,
+            defenseR: 128,
             speed: 57
         }
     },
@@ -8339,8 +8426,8 @@ var loomians = {
         baseStats: {
             hp: 33,
             energy: 50,
-            attack: 35,
-            defense: 33,
+            attack: 33,
+            defense: 35,
             attackR: 37,
             defenseR: 63,
             speed: 52
@@ -8357,8 +8444,8 @@ var loomians = {
         baseStats: {
             hp: 51,
             energy: 62,
-            attack: 70,
-            defense: 45,
+            attack: 45,
+            defense: 70,
             attackR: 72,
             defenseR: 79,
             speed: 81
@@ -8373,8 +8460,8 @@ var loomians = {
         baseStats: {
             hp: 72,
             energy: 83,
-            attack: 96,
-            defense: 54,
+            attack: 54,
+            defense: 96,
             attackR: 99,
             defenseR: 100,
             speed: 105
@@ -8436,9 +8523,9 @@ var loomians = {
     psygris: {
         name: "Psygris",
         types: ["Mind", "Earth"],
-        typeVariants: [{ ability: "Elder Mane", typeChart: "ElderMane" }],
         weight: 115,
         height: 89,
+        typeVariants: [{ ability: "Elder Mane", typeChart: "ElderMane" }],
         baseStats: {
             hp: 91,
             energy: 73,
@@ -8505,8 +8592,14 @@ var loomians = {
     'glintera-fire': {
         name: "Glintera-Fire",
         types: ["Earth", "Fire"],
+        otherForms: [
+            "Glintera-Water", "Glintera-Electric", "Glintera-Light", "Glintera-Dark",
+            "Glintera-Fire-Geoknight", "Glintera-Water-Geoknight", "Glintera-Electric-Geoknight",
+            "Glintera-Light-Geoknight", "Glintera-Dark-Geoknight"
+        ],
         weight: 68,
         height: 30,
+        icon: "glintera",
         baseStats: {
             hp: 50,
             energy: 75,
@@ -8521,8 +8614,10 @@ var loomians = {
     'glintera-water': {
         name: "Glintera-Water",
         types: ["Earth", "Water"],
+        baseSpecies: "Glintera-Fire",
         weight: 68,
         height: 30,
+        icon: "glintera",
         baseStats: {
             hp: 111,
             energy: 75,
@@ -8537,8 +8632,10 @@ var loomians = {
     'glintera-electric': {
         name: "Glintera-Electric",
         types: ["Earth", "Electric"],
+        baseSpecies: "Glintera-Fire",
         weight: 68,
         height: 30,
+        icon: "glintera",
         baseStats: {
             hp: 60,
             energy: 75,
@@ -8553,8 +8650,10 @@ var loomians = {
     'glintera-light': {
         name: "Glintera-Light",
         types: ["Earth", "Light"],
+        baseSpecies: "Glintera-Fire",
         weight: 68,
         height: 30,
+        icon: "glintera",
         baseStats: {
             hp: 93,
             energy: 75,
@@ -8569,8 +8668,10 @@ var loomians = {
     'glintera-dark': {
         name: "Glintera-Dark",
         types: ["Earth", "Dark"],
+        baseSpecies: "Glintera-Fire",
         weight: 68,
         height: 30,
+        icon: "glintera",
         baseStats: {
             hp: 96,
             energy: 75,
@@ -8588,8 +8689,10 @@ var loomians = {
         ability: "Merge",
         soulMove: "Fusion Barrage",
         item: "Glintburst",
+        baseSpecies: "Glintera-Fire",
         weight: 340,
         height: 121,
+        icon: "glintera-geoknight-fire",
         baseStats: {
             hp: 111,
             energy: 0,
@@ -8607,8 +8710,10 @@ var loomians = {
         ability: "Merge",
         soulMove: "Fusion Barrage",
         item: "Glintburst",
+        baseSpecies: "Glintera-Fire",
         weight: 340,
         height: 121,
+        icon: "glintera-geoknight-water",
         baseStats: {
             hp: 111,
             energy: 0,
@@ -8626,8 +8731,10 @@ var loomians = {
         ability: "Merge",
         soulMove: "Fusion Barrage",
         item: "Glintburst",
+        baseSpecies: "Glintera-Fire",
         weight: 340,
         height: 121,
+        icon: "glintera-geoknight-electric",
         baseStats: {
             hp: 111,
             energy: 0,
@@ -8645,8 +8752,10 @@ var loomians = {
         ability: "Merge",
         soulMove: "Fusion Barrage",
         item: "Glintburst",
+        baseSpecies: "Glintera-Fire",
         weight: 340,
         height: 121,
+        icon: "glintera-geoknight-light",
         baseStats: {
             hp: 111,
             energy: 0,
@@ -8664,8 +8773,10 @@ var loomians = {
         ability: "Merge",
         soulMove: "Fusion Barrage",
         item: "Glintburst",
+        baseSpecies: "Glintera-Fire",
         weight: 340,
         height: 121,
+        icon: "glintera-geoknight-dark",
         baseStats: {
             hp: 111,
             energy: 0,
@@ -8714,11 +8825,11 @@ var loomians = {
     pikbug: {
         name: "Pikbug",
         types: ["Bug", "Metal"],
-        typeVariants: [{ ability: "Earthmover", typeChart: "Earthmover" }],
         finalEvo: false,
         tier: "NFE",
         weight: 6,
         height: 18,
+        typeVariants: [{ ability: "Earthmover", typeChart: "Earthmover" }],
         baseStats: {
             hp: 30,
             energy: 63,
@@ -8733,11 +8844,11 @@ var loomians = {
     crawlley: {
         name: "Crawlley",
         types: ["Bug", "Metal"],
-        typeVariants: [{ ability: "Earthmover", typeChart: "Earthmover" }],
         finalEvo: false,
         tier: "NFE",
         weight: 86,
         height: 38,
+        typeVariants: [{ ability: "Earthmover", typeChart: "Earthmover" }],
         baseStats: {
             hp: 53,
             energy: 83,
@@ -8752,15 +8863,15 @@ var loomians = {
     carapede: {
         name: "Carapede",
         types: ["Bug", "Metal"],
-        typeVariants: [{ ability: "Earthmover", typeChart: "Earthmover" }],
         weight: 308,
         height: 160,
+        typeVariants: [{ ability: "Earthmover", typeChart: "Earthmover" }],
         baseStats: {
             hp: 74,
             energy: 96,
-            attack: 83,
+            attack: 93,
             defense: 140,
-            attackR: 49,
+            attackR: 39,
             defenseR: 76,
             speed: 91
         }
@@ -9132,11 +9243,11 @@ var loomians = {
     navilite: {
         name: "Navilite",
         types: ["Metal"],
-        typeVariants: [{ ability: "Solar Powered", typeChart: "SolarPowered" }],
         finalEvo: false,
         tier: "NFE",
         weight: 106,
         height: 55,
+        typeVariants: [{ ability: "Solar Powered", typeChart: "SolarPowered" }],
         baseStats: {
             hp: 60,
             energy: 60,
@@ -9151,15 +9262,15 @@ var loomians = {
     xenark: {
         name: "Xenark",
         types: ["Metal", "Dark"],
-        typeVariants: [{ ability: "Solar Powered", typeChart: "SolarPowered" }],
         weight: 86,
         height: 92,
+        typeVariants: [{ ability: "Solar Powered", typeChart: "SolarPowered" }],
         baseStats: {
-            hp: 60,
+            hp: 90,
             energy: 90,
             attack: 120,
             defense: 75,
-            attackR: 90,
+            attackR: 60,
             defenseR: 90,
             speed: 90
         }
@@ -9168,9 +9279,9 @@ var loomians = {
     radiarc: {
         name: "Radiarc",
         types: ["Metal", "Electric"],
-        typeVariants: [{ ability: "Solar Powered", typeChart: "SolarPowered" }],
         weight: 161,
         height: 74,
+        typeVariants: [{ ability: "Solar Powered", typeChart: "SolarPowered" }],
         baseStats: {
             hp: 90,
             energy: 90,
@@ -9257,8 +9368,8 @@ var loomians = {
         types: ["Ice", "Plant"],
         finalEvo: false,
         tier: "NFE",
-        weight: 5,
-        height: 19,
+        weight: 16,
+        height: 45,
         baseStats: {
             hp: 70,
             energy: 83,
@@ -9273,8 +9384,8 @@ var loomians = {
     slugoona: {
         name: "Slugoona",
         types: ["Ice", "Plant"],
-        weight: 5,
-        height: 19,
+        weight: 75,
+        height: 88,
         baseStats: {
             hp: 87,
             energy: 91,
@@ -9325,7 +9436,6 @@ var loomians = {
     stagnite: {
         name: "Stagnite",
         types: ["Bug", "Fire"],
-        finalEvo: false,
         tier: "NFE",
         weight: 76,
         height: 78,
@@ -9340,6 +9450,92 @@ var loomians = {
         }
     },
 
+    mudmelo: {
+        name: "Mudmelo",
+        types: ["Earth"],
+        finalEvo: false,
+        tier: "NFE",
+        weight: 1,
+        height: 8,
+        baseStats: {
+            hp: 32,
+            energy: 50,
+            attack: 50,
+            defense: 74,
+            attackR: 25,
+            defenseR: 58,
+            speed: 50
+        }
+    },
+
+    chocolotl: {
+        name: "Chocolotl",
+        types: ["Earth"],
+        finalEvo: false,
+        tier: "NFE",
+        weight: 7,
+        height: 30,
+        baseStats: {
+            hp: 69,
+            energy: 70,
+            attack: 71,
+            defense: 99,
+            attackR: 41,
+            defenseR: 74,
+            speed: 60
+        }
+    },
+
+    smorasaur: {
+        name: "Smorasaur",
+        types: ["Earth", "Dark"],
+        weight: 38,
+        height: 62,
+        baseStats: {
+            hp: 89,
+            energy: 79,
+            attack: 103,
+            defense: 118,
+            attackR: 55,
+            defenseR: 83,
+            speed: 88
+        }
+    },
+
+    steekey: {
+        name: "Steekey",
+        types: ["Toxic"],
+        finalEvo: false,
+        tier: "NFE",
+        weight: 7,
+        height: 25,
+        baseStats: {
+            hp: 43,
+            energy: 62,
+            attack: 61,
+            defense: 61,
+            attackR: 55,
+            defenseR: 89,
+            speed: 70
+        }
+    },
+
+    clerimel: {
+        name: "Clerimel",
+        types: ["Toxic"],
+        weight: 24,
+        height: 54,
+        baseStats: {
+            hp: 74,
+            energy: 72,
+            attack: 83,
+            defense: 82,
+            attackR: 78,
+            defenseR: 103,
+            speed: 98
+        }
+    },
+
     duskit: {
         name: "Duskit",
         types: ["Mind", "Spirit"],
@@ -9347,7 +9543,7 @@ var loomians = {
         sAbility: ["Mean Spirited"],
         weight: 16,
         height: 37,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 74,
             energy: 100,
@@ -9374,7 +9570,7 @@ var loomians = {
         sAbility: ["Rechargeable"],
         weight: 38,
         height: 69,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         typeVariants: [{ ability: "Raging Fire", typeChart: "RagingFire" }, { ability: "Rechargeable", typeChart: "Rechargeable" }],
         baseStats: {
             hp: 72,
@@ -9400,7 +9596,7 @@ var loomians = {
         sAbility: ["Replicate"],
         weight: 135,
         height: 103,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 58,
             energy: 118,
@@ -9422,9 +9618,10 @@ var loomians = {
         types: ["Water"],
         abilities: ["Brute Force"],
         sAbility: ["Hydrate"],
+        otherForms: ["Dakuda-Overcharged"],
         weight: 135,
         height: 86,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Hydrate", typeChart: "Hydrate" }],
         baseStats: {
             hp: 99,
@@ -9449,9 +9646,10 @@ var loomians = {
         ability: "Railgun",
         soulMove: "Electro Blast",
         item: "Dakuburst",
+        baseSpecies: "Dakuda",
         weight: 135,
         height: 86,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 119,
             energy: 119,
@@ -9491,7 +9689,7 @@ var loomians = {
         ability: "Adaptable",
         weight: 8,
         height: 66,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 100,
             energy: 100,
@@ -9520,7 +9718,7 @@ var loomians = {
         sAbility: ["Heavy Fists"],
         weight: 125,
         height: 92,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 107,
             energy: 123,
@@ -9544,7 +9742,7 @@ var loomians = {
         sAbility: ["Nightmarish"],
         weight: 141,
         height: 99,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 164,
             energy: 116,
@@ -9570,7 +9768,7 @@ var loomians = {
         tier: "NFE",
         weight: 10,
         height: 35,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 105,
             energy: 90,
@@ -9597,7 +9795,7 @@ var loomians = {
         sAbility: ["Overcharged"],
         weight: 114,
         height: 107,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 105,
             energy: 105,
@@ -9624,7 +9822,7 @@ var loomians = {
         sAbility: ["Third-degree Burn"],
         weight: 198,
         height: 116,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 96,
             energy: 115,
@@ -9650,7 +9848,7 @@ var loomians = {
         sAbility: ["Frostbite"],
         weight: 236,
         height: 122,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 96,
             energy: 115,
@@ -9675,7 +9873,7 @@ var loomians = {
         ability: "Obsidian Heart",
         weight: 429,
         height: 145,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 96,
             energy: 115,
@@ -9703,7 +9901,7 @@ var loomians = {
         sAbility: ["All Seeing"],
         weight: 198,
         height: 116,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 115,
             energy: 90,
@@ -9728,7 +9926,7 @@ var loomians = {
         sAbility: ["All Seeing"],
         weight: 198,
         height: 116,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 115,
             energy: 90,
@@ -9753,7 +9951,7 @@ var loomians = {
         sAbility: ["All Seeing"],
         weight: 198,
         height: 116,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 115,
             energy: 90,
@@ -9777,9 +9975,10 @@ var loomians = {
         types: ["Ancient", "Mind"],
         abilities: ["Enchanted Coat"],
         sAbility: ["Quick Recovery"],
+        otherForms: ["Cosmiore-Cracked", "Cosmiore-Unleashed"],
         weight: 123,
         height: 37,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         formerNames: ["Cosmiore"],
         icon: "cosmiore",
         baseStats: {
@@ -9805,9 +10004,10 @@ var loomians = {
         types: ["Ancient", "Mind"],
         abilities: ["Enchanted Coat"],
         sAbility: ["Eager"],
+        baseSpecies: "Cosmiore-Encased",
         weight: 123,
         height: 37,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 99,
             energy: 115,
@@ -9830,9 +10030,10 @@ var loomians = {
         types: ["Ancient", "Mind"],
         abilities: ["Cosmic Pressure"],
         sAbility: ["Idiosyncratic"],
+        baseSpecies: "Cosmiore-Encased",
         weight: 123,
         height: 37,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 99,
             energy: 105,
@@ -9857,7 +10058,7 @@ var loomians = {
         sAbility: ["Intensify"],
         weight: 13,
         height: 40,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 111,
             energy: 81,
@@ -9885,7 +10086,7 @@ var loomians = {
         sAbility: ["Incandescent"],
         weight: 10,
         height: 27,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 76,
             energy: 115,
@@ -9910,7 +10111,7 @@ var loomians = {
         sAbility: ["Pitch-Black"],
         weight: 10,
         height: 27,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 76,
             energy: 115,
@@ -9933,9 +10134,10 @@ var loomians = {
         types: ["Dark", "Mind"],
         abilities: ["Mysterious Cloak"],
         sAbility: ["Applied Frustration"],
+        otherForms: ["Metronette-Willbound"],
         weight: 31,
         height: 38,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 83,
             energy: 128,
@@ -9961,9 +10163,10 @@ var loomians = {
         ability: "Demanding",
         soulMove: "Sinister Shackles",
         item: "Metroburst",
+        baseSpecies: "Metronette",
         weight: 31,
         height: 38,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 83,
             energy: 98,
@@ -9990,7 +10193,7 @@ var loomians = {
         sAbility: ["Frenzy"],
         weight: 221,
         height: 86,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 66,
             energy: 120,
@@ -10008,14 +10211,17 @@ var loomians = {
         ]
     },
 
-    gargolem: {
-        name: "Gargolem",
+    'gargolem-base': {
+        name: "Gargolem-Base",
         types: ["Earth", "Air"],
         abilities: ["Immunized"],
         sAbility: ["Master"],
+        otherForms: ["Gargolem-Attack", "Gargolem-Defense", "Gargolem-Speed"],
         weight: 155,
         height: 73,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
+        formerNames: ["Gargolem"],
+        icon: "gargolem",
         baseStats: {
             hp: 55,
             energy: 105,
@@ -10040,9 +10246,10 @@ var loomians = {
         types: ["Earth", "Air"],
         abilities: ["Immunized"],
         sAbility: ["Master"],
+        baseSpecies: "Gargolem-Base",
         weight: 171,
         height: 77,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 55,
             energy: 105,
@@ -10067,9 +10274,10 @@ var loomians = {
         types: ["Earth", "Air"],
         abilities: ["Immunized"],
         sAbility: ["Master"],
+        baseSpecies: "Gargolem-Base",
         weight: 181,
         height: 78,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 55,
             energy: 105,
@@ -10094,9 +10302,10 @@ var loomians = {
         types: ["Earth", "Air"],
         abilities: ["Immunized"],
         sAbility: ["Master"],
+        baseSpecies: "Gargolem-Base",
         weight: 64,
         height: 61,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 55,
             energy: 105,
@@ -10121,9 +10330,10 @@ var loomians = {
         types: ["Mind", "Air"],
         abilities: ["Hag"],
         sAbility: ["Frenzy"],
+        gender: "Female",
         weight: 191,
         height: 74,
-        gender: ["Female"],
+        genders: ["Female"],
         baseStats: {
             hp: 93,
             energy: 95,
@@ -10144,6 +10354,22 @@ var loomians = {
         ]
     },
 
+    gorgamat: {
+        name: "Gorgamat",
+        types: ["Toxic", "Dark"],
+        weight: 242,
+        height: 102,
+        baseStats: {
+            hp: 158,
+            energy: 88,
+            attack: 118,
+            defense: 88,
+            attackR: 58,
+            defenseR: 87,
+            speed: 78
+        }
+    },
+
     wabalisc: {
         name: "Wabalisc",
         types: ["Ice"],
@@ -10151,7 +10377,7 @@ var loomians = {
         sAbility: ["Hasty"],
         weight: 131,
         height: 86,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 106,
             energy: 103,
@@ -10177,7 +10403,7 @@ var loomians = {
         sAbility: ["Aggressive"],
         weight: 221,
         height: 86,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         typeVariants: [{ ability: "Aqua Body", typeChart: "AquaBody" }],
         baseStats: {
             hp: 116,
@@ -10201,9 +10427,10 @@ var loomians = {
         types: ["Metal", "Light"],
         abilities: ["Reverberate"],
         sAbility: ["Mystic Tone"],
+        otherForms: ["Celesting-Stellarchime"],
         weight: 21,
         height: 33,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 125,
             energy: 125,
@@ -10228,9 +10455,10 @@ var loomians = {
         ability: "Effulgent",
         soulMove: "Miracle Beam",
         item: "Celeburst",
+        baseSpecies: "Celesting",
         weight: 21,
         height: 33,
-        gender: ["Ungendered"],
+        genders: ["Ungendered"],
         baseStats: {
             hp: 150,
             energy: 111,
@@ -10257,7 +10485,7 @@ var loomians = {
         sAbility: ["Facade"],
         weight: 34,
         height: 59,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 95,
             energy: 113,
@@ -10284,7 +10512,7 @@ var loomians = {
         sAbility: ["Sharp Claws"],
         weight: 106,
         height: 98,
-        gender: ["Male", "Female"],
+        genders: ["Male", "Female"],
         baseStats: {
             hp: 101,
             energy: 78,
@@ -10328,6 +10556,19 @@ var moves = {
         mr1: "Melee Attack",
         mr2: "Melee Defense",
         contact: true
+    },
+
+    'spring-loaded smash': {
+        name: "Spring-Loaded Smash",
+        power: 100,
+        energy: 0,
+        accuracy: "N/A",
+        type: "Simple",
+        mr: "Melee",
+        mr1: "Melee Attack",
+        mr2: "Melee Defense",
+        contact: true,
+        crit: true
     },
 
     singe: {
@@ -11645,6 +11886,18 @@ var moves = {
         contact: true
     },
 
+    frostspineSurge: {
+        name: "Frostspine Surge",
+        power: 125,
+        energy: 0,
+        accuracy: "N/A",
+        type: "Ice",
+        mr: "Melee",
+        mr1: "Melee Attack",
+        mr2: "Melee Defense",
+        aoe: true
+    },
+
     frigidFrenzy: {
         name: "Frigid Frenzy",
         power: 25,
@@ -12806,6 +13059,18 @@ var moves = {
         contact: true
     },
 
+    steelspineSurge: {
+        name: "Steelspine Surge",
+        power: 125,
+        energy: 0,
+        accuracy: "N/A",
+        type: "Metal",
+        mr: "Melee",
+        mr1: "Melee Attack",
+        mr2: "Melee Defense",
+        aoe: true
+    },
+
     steelGrit: {
         name: "Steel Grit",
         power: -1,
@@ -13101,6 +13366,18 @@ var moves = {
         name: "Undermine",
         power: 70,
         energy: 35,
+        accuracy: 100,
+        type: "Earth",
+        mr: "Melee",
+        mr1: "Melee Attack",
+        mr2: "Melee Defense",
+        contact: true,
+    },
+
+    hyperBlitz: {
+        name: "Hyper Blitz",
+        power: 120,
+        energy: 85,
         accuracy: 100,
         type: "Earth",
         mr: "Melee",
@@ -13998,6 +14275,19 @@ var moves = {
         bite: true
     },
 
+    overconsume: {
+        name: "Overconsume",
+        power: 100,
+        energy: 30,
+        accuracy: 100,
+        type: "Toxic",
+        mr: "Melee",
+        mr1: "Melee Attack",
+        mr2: "Melee Defense",
+        contact: true,
+        bite: true
+    },
+
     venomSlash: {
         name: "Venom Slash",
         power: 70,
@@ -14144,6 +14434,7 @@ var moves = {
         mr: "Ranged",
         mr1: "Ranged Attack",
         mr2: "Ranged Defense",
+        aoe: true,
         stat: {amount: -1, battle: "Offense", stat: "AttackR"}
     },
 
@@ -15599,6 +15890,15 @@ var moves = {
         mr: "Support"
     },
 
+    insist: {
+        name: "Insist",
+        power: 0,
+        energy: 50,
+        accuracy: "N/A",
+        type: "Simple",
+        mr: "Support"
+    },
+
     bananaSplit: {
         name: "Banana Split",
         power: 0,
@@ -15798,7 +16098,7 @@ var abilities = ["Ability Thief", "Ace", "Adorable", "Aggressive", "Ambush", "An
                  "Night Light", "Intensify", "Power Claw", "Medic", "Boneheaded", "Metallic", "Power Legs", "Merge", "Greed", "Energy-Feeding", "Gain-Feeding", "Self-Destruct", "Snowball",
                  "Snow Glider", "Recruit", "Veteran", "Spoils of War", "Sticky", "Stoked", "Electrify", "Cavernous", "Conditioned", "Black Heart", "Extended Reach", "High-Strung", "Dirt Dash",
                  "Earthmover", "Dust Devil", "Arctic", "Dead of Winter", "Soul Hoarder", "Brave Cub", "Elder Mane", "Shifty", "Solar Powered", "Extraterrestrial", "Noxious Razorback", "Virulent Hypnosis",
-                 "High Pressure", "Slick Scales", "Pugilist"];
+                 "High Pressure", "Slick Scales", "Pugilist", "Detonate", "Packed Punch", "Air Guard", "Locked In", "Toasty", "Charred Skin"];
 
 var typeModAbilities = {
     coursingVenom: {
@@ -15933,6 +16233,18 @@ var typeModAbilities = {
         powerMod: false
     },
 
+    toasty: {
+        name: "Toasty",
+        typeModifier: { type: "Ice", modifier: 0.5},
+        powerMod: false
+    },
+
+    charredSkin: {
+        name: "Charred Skin",
+        typeModifier: { type: "Fire", modifier: 0},
+        powerMod: false
+    },
+
     wholesome: {
         name: "Wholesome",
         typeModifier: { type: "Brawler", type2: "Mind", modifier: 0.5},
@@ -16042,29 +16354,25 @@ var typeModAbilities = {
     },
 }
 
-var items = [
-    "Heavy Shield", "Heavy Armor", "Power Cuffs", "Health Amulet", "Drain Orb",
-    "Mystic Wand", "Drop of Youth", "Energy Orb", "Chocolate Bar", "Mysterious Dust",
-    "Heavy Shackles", "Thunder Orb", "Volcanic Ash", "Rageful Plushie", "Clutch Plushie",
-    "Specialty Boots", "Milkshake", "Kabunga Coffee", "Specialty Goggles",
-    "Specialty Gloves", "Restrictive Armor", "Restrictive Shield", "Dry Ice",
-    "Virulent Fang", "Clear Lens", "Scrap Metal", "Spare Cable", "Quantum Core",
-    "Power Core", "Freezer Core", "Voltaic Core", "Flame Core", "Rain Globe", "Wind Globe",
-    "Fog Globe", "Heat Globe", "Storm Globe", "Rain Scale", "Wind Scale", "Fog Scale",
-    "Heat Scale", "Storm Scale", "Simple Essence", "Plain Pearl", "Plain Shell",
-    "Fire Essence", "Flame Pearl", "Flame Shell", "Water Essence", "Wave Pearl",
-    "Wave Shell", "Plant Essence", "Blossom Pearl", "Blossom Shell", "Electric Essence",
-    "Volt Pearl", "Volt Shell", "Ice Essence", "Frost Pearl", "Frost Shell", "Earth Essence",
-    "Terra Pearl", "Terra Shell", "Light Essence", "Shine Pearl", "Shine Shell",
-    "Dark Essence", "Shade Pearl", "Shade Shell", "Bug Essence", "Web Pearl", "Web Shell",
-    "Metal Essence", "Metallic Pearl", "Metallic Shell", "Air Essence", "Draft Pearl",
-    "Draft Shell", "Toxic Essence", "Noxious Pearl", "Noxious Shell", "Spirit Essence",
-    "Spectral Pearl", "Spectral Shell", "Mind Essence", "Mental Pearl", "Mental Shell",
-    "Ancient Essence", "Archaic Pearl", "Archaic Shell", "Brawler Essence", "Martial Pearl",
-    "Martial Shell", "Floraburst", "Gastroburst", "Eruptiburst", "Krakaburst", "Iciburst",
-    "Stratuburst", "Skeliburst", "Joltburst", "Noshburst", "Imperiburst", "Dreggoburst",
-    "Kramburst", "Glintburst", "Dakuburst", "Metroburst", "Celeburst"
-];
+var items = ["Heavy Shield", "Heavy Armor", "Power Cuffs", "Health Amulet", "Drain Orb", "Mystic Wand", "Drop of Youth", "Energy Orb", "Chocolate Bar", "Mysterious Dust", "Heavy Shackles", "Thunder Orb",
+             "Volcanic Ash", "Rageful Plushie", "Clutch Plushie", "Specialty Boots", "Milkshake", "Kabunga Coffee", "Specialty Goggles", "Specialty Gloves", "Restrictive Armor", "Restrictive Shield",
+             "Dry Ice", "Virulent Fang", "Clear Lens", "Scrap Metal", "Spare Cable", "Quantum Core", "Power Core", "Freezer Core", "Voltaic Core", "Flame Core", "Rain Globe", "Wind Globe", "Fog Globe",
+             "Heat Globe", "Storm Globe", "Rain Scale", "Wind Scale", "Fog Scale", "Heat Scale", "Storm Scale"];
+
+for (let ty in types) {
+    if (types[ty].otherName != "heavybag") {
+        items.push(ty.charAt(0).toUpperCase() + ty.slice(1) + " Essence");
+        items.push(types[ty].otherName.charAt(0).toUpperCase() + types[ty].otherName.slice(1) + " Pearl");
+        items.push(types[ty].otherName.charAt(0).toUpperCase() + types[ty].otherName.slice(1) + " Shell");
+    }
+}
+
+for (let loo in loomians) {
+    if (loomians[loo].item) {
+        if (items.includes(loomians[loo].item));
+        else items.push(loomians[loo].item);
+    }    
+}
 
 // App-only item details (icons live in src/assets/icons/<icon>.png).
 var itemInfo = {
@@ -16176,11 +16484,12 @@ var itemInfo = {
     "Wind Globe": { description: "This trinket can be used by a Loomian when entering battle to summon strong gusts for 3 turns.", icon: "windglobe" },
     "Wind Scale": { description: "When a Loomian equipped with Wind Scale summons strong gusts in battle, the winds will last 3 turns longer.", icon: "windscale" },
     "Kramburst": { description: "" },
-    "Glintburst": { description: "" }
+    "Glintburst": { description: "" },
+    "Springburst": { description: "" },
+    "Fenburst M": { description: "", icon: "fenburst-m" },
+    "Fenburst I": { description: "", icon: "fenburst-i" }
 };
 
 var sets = [];
 
-var changelog = "Route 9 Loomians added.";
-
-export { loomians, moves, types, abilities, typeModAbilities, items, itemInfo, sets, changelog };
+export { loomians, moves, types, abilities, typeModAbilities, items, itemInfo, sets };
