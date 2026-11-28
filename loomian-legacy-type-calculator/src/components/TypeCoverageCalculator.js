@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { typeChart, specialTypeCharts } from '../typechart';
 import { typeCoverageList } from './gameData';
+import LoomianHoverCard from './LoomianHoverCard';
 import LastUpdated from './lastUpdated';
 import useDarkMode from './useDarkMode';
 import '../App.css';
@@ -24,8 +25,7 @@ function TypeCoverageCalculator() {
     const [excludeParentheses, setExcludeParentheses] = useState(false);
     const [showSuperEffectiveAll, setShowSuperEffectiveAll] = useState(false);
     const [darkMode, toggleDarkMode] = useDarkMode();
-    const [excludeNFE, setExcludeNFE] = useState(false);
-    const [excludeLC, setExcludeLC] = useState(false);
+    const [excludeNotFullyEvolved, setExcludeNotFullyEvolved] = useState(false);
 
     const handleTypeChange = (index, value) => {
         const updatedTypes = selectedTypes.map((type, i) =>
@@ -42,13 +42,9 @@ function TypeCoverageCalculator() {
         setShowSuperEffectiveAll(e.target.checked);
     };
 
-    const handleExcludeNFEChange = (e) => {
-        setExcludeNFE(e.target.checked);
+    const handleExcludeNotFullyEvolvedChange = (e) => {
+        setExcludeNotFullyEvolved(e.target.checked);
     };
-    
-    const handleExcludeLCChange = (e) => {
-        setExcludeLC(e.target.checked);
-    };    
 
     const calculateCoverage = () => {
         const selectedTypesFiltered = selectedTypes.filter(type => type !== 'None');
@@ -79,10 +75,7 @@ function TypeCoverageCalculator() {
                 return;
             }
 
-            if (excludeNFE && loomian.tier === 'NFE') {
-                return;
-            }
-            if (excludeLC && loomian.tier === 'LC') {
+            if (excludeNotFullyEvolved && loomian.notFullyEvolved) {
                 return;
             }
 
@@ -205,25 +198,14 @@ function TypeCoverageCalculator() {
                     </label>
                     <input
                         type="checkbox"
-                        id="exclude-nfe"
-                        checked={excludeNFE}
-                        onChange={handleExcludeNFEChange}
+                        id="exclude-not-fully-evolved"
+                        checked={excludeNotFullyEvolved}
+                        onChange={handleExcludeNotFullyEvolvedChange}
                         className="checkbox-input"
                         style={{ marginLeft: '20px' }}
                     />
-                    <label htmlFor="exclude-nfe" className="checkbox-label">
-                        Exclude NFE
-                    </label>
-                    <input
-                        type="checkbox"
-                        id="exclude-lc"
-                        checked={excludeLC}
-                        onChange={handleExcludeLCChange}
-                        className="checkbox-input"
-                        style={{ marginLeft: '20px' }}
-                    />
-                    <label htmlFor="exclude-lc" className="checkbox-label">
-                        Exclude LC
+                    <label htmlFor="exclude-not-fully-evolved" className="checkbox-label">
+                        Exclude Not Fully Evolved
                     </label>
                 </div>
                 <button onClick={calculateCoverage}>Calculate Coverage</button>
@@ -232,51 +214,51 @@ function TypeCoverageCalculator() {
                 <div className="coverage-results">
 
                     {showSuperEffectiveAll && (
-                        <div className="coverage-category">
+                        <div className="coverage-category" data-kind="all">
                             <h2>Super Effective (All) ({coverageResults.superEffectiveAll.length})</h2>
                             {coverageResults.superEffectiveAll.map(loomian => (
-                                <div key={loomian.name} className="loomian">
+                                <LoomianHoverCard key={loomian.name} name={loomian.name} className="loomian">
                                     <img src={loomian.icon} alt={loomian.name} className="loomian-icon" />
                                     <span>{loomian.name}</span>
-                                </div>
+                                </LoomianHoverCard>
                             ))}
                         </div>
                     )}
 
-                    <div className="coverage-category">
+                    <div className="coverage-category" data-kind="super">
                         <h2>Super Effective ({coverageResults.superEffective.length})</h2>
                         {coverageResults.superEffective.map(loomian => (
-                            <div key={loomian.name} className="loomian">
+                            <LoomianHoverCard key={loomian.name} name={loomian.name} className="loomian">
                                 <img src={loomian.icon} alt={loomian.name} className="loomian-icon" />
                                 <span>{loomian.name}</span>
-                            </div>
+                            </LoomianHoverCard>
                         ))}
                     </div>
-                    <div className="coverage-category">
+                    <div className="coverage-category" data-kind="normal">
                         <h2>Normal Effectiveness ({coverageResults.normalEffectiveness.length})</h2>
                         {coverageResults.normalEffectiveness.map(loomian => (
-                            <div key={loomian.name} className="loomian">
+                            <LoomianHoverCard key={loomian.name} name={loomian.name} className="loomian">
                                 <img src={loomian.icon} alt={loomian.name} className="loomian-icon" />
                                 <span>{loomian.name}</span>
-                            </div>
+                            </LoomianHoverCard>
                         ))}
                     </div>
-                    <div className="coverage-category">
+                    <div className="coverage-category" data-kind="weak">
                         <h2>Not Very Effective ({coverageResults.notVeryEffective.length})</h2>
                         {coverageResults.notVeryEffective.map(loomian => (
-                            <div key={loomian.name} className="loomian">
+                            <LoomianHoverCard key={loomian.name} name={loomian.name} className="loomian">
                                 <img src={loomian.icon} alt={loomian.name} className="loomian-icon" />
                                 <span>{loomian.name}</span>
-                            </div>
+                            </LoomianHoverCard>
                         ))}
                     </div>
-                    <div className="coverage-category">
+                    <div className="coverage-category" data-kind="none">
                         <h2>No Effect ({coverageResults.noEffect.length})</h2>
                         {coverageResults.noEffect.map(loomian => (
-                            <div key={loomian.name} className="loomian">
+                            <LoomianHoverCard key={loomian.name} name={loomian.name} className="loomian">
                                 <img src={loomian.icon} alt={loomian.name} className="loomian-icon" />
                                 <span>{loomian.name}</span>
-                            </div>
+                            </LoomianHoverCard>
                         ))}
                     </div>
                 </div>

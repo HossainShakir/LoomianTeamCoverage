@@ -4,6 +4,7 @@ import LoomianEditor from './LoomianEditor';
 import TypeBadge from '../typeBadge';
 import LastUpdated from './lastUpdated';
 import LoomianDropdown from './LoomianDropdown';
+import LoomianHoverCard from './LoomianHoverCard';
 import useDarkMode from './useDarkMode';
 import '../App.css';
 
@@ -341,12 +342,12 @@ function Teambuilder() {
                                         const itemData = itemName ? getItem(itemName) : null;
 
                                         return (
-                                            <div className="loomian-with-item">
+                                            <LoomianHoverCard key={idx} name={loomian.name} className="loomian-with-item">
                                                 <img src={loomianData?.icon} alt={loomian.name} className="loomian-icon" />
                                                 {itemData && (
                                                     <img src={itemData.icon} alt={itemData.name} className="loomian-item-icon" />
                                                 )}
-                                            </div>
+                                            </LoomianHoverCard>
                                         );
                                     })}
                                     </div>
@@ -382,8 +383,10 @@ function Teambuilder() {
                                 <div key={index} className="loomian-container-teambuild">
                                     <div className="teambuilder-editor">
                                         <div className="loomian-header">
-                                            <img src={getLoomian(loomian.name)?.icon} alt={loomian.name} />
-                                            <span>{loomian.name}</span>
+                                            <LoomianHoverCard name={loomian.name} className="loomian-header-name">
+                                                <img src={getLoomian(loomian.name)?.icon} alt={loomian.name} />
+                                                <span>{loomian.name}</span>
+                                            </LoomianHoverCard>
                                             <div className="type-badges">
                                                 {loomian.types.primary !== 'None' && <TypeBadge type={loomian.types.primary} />}
                                                 {loomian.types.secondary !== 'None' && <TypeBadge type={loomian.types.secondary} />}

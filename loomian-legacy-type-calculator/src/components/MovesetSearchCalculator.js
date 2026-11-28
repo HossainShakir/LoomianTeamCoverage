@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { loomianList, moveNames } from './gameData';
+import LoomianHoverCard from './LoomianHoverCard';
 import LastUpdated from './lastUpdated';
 import useDarkMode from './useDarkMode';
 import '../App.css';
@@ -10,8 +11,7 @@ function MovesetSearchCalculator() {
     const [error, setError] = useState('');
     const [searchAtLeastOne, setSearchAtLeastOne] = useState(false);
     const [darkMode, toggleDarkMode] = useDarkMode();
-    const [excludeNFE, setExcludeNFE] = useState(false);
-    const [excludeLC, setExcludeLC] = useState(false);
+    const [excludeNotFullyEvolved, setExcludeNotFullyEvolved] = useState(false);
 
     const handleMoveChange = (index, value) => {
         const updatedMoves = selectedMoves.map((move, i) => (i === index ? value : move));
@@ -22,12 +22,8 @@ function MovesetSearchCalculator() {
         setSearchAtLeastOne(!searchAtLeastOne);
     };
 
-    const handleExcludeNFEChange = () => {
-        setExcludeNFE(!excludeNFE);
-    };
-
-    const handleExcludeLCChange = () => {
-        setExcludeLC(!excludeLC);
+    const handleExcludeNotFullyEvolvedChange = (e) => {
+        setExcludeNotFullyEvolved(e.target.checked);
     };
 
     const searchLoomians = () => {
@@ -59,10 +55,9 @@ function MovesetSearchCalculator() {
             }
         });
 
-        // Filter out NFE and LC Loomians based on the selected options
+        // Filter out Loomians that aren't fully evolved if selected
         const filteredResults = results.filter(loomian => {
-            if (excludeNFE && loomian.tier === 'NFE') return false;
-            if (excludeLC && loomian.tier === 'LC') return false;
+            if (excludeNotFullyEvolved && loomian.notFullyEvolved) return false;
             return true;
         });
 
@@ -74,8 +69,7 @@ function MovesetSearchCalculator() {
         setSearchResults([]);
         setError('');
         setSearchAtLeastOne(false);
-        setExcludeNFE(false);
-        setExcludeLC(false);
+        setExcludeNotFullyEvolved(false);
     };
 
     const filterMoves = (input) => {
@@ -135,26 +129,14 @@ function MovesetSearchCalculator() {
                     </label>
                     <input
                         type="checkbox"
-                        id="exclude-nfe"
-                        checked={excludeNFE}
-                        onChange={handleExcludeNFEChange}
+                        id="exclude-not-fully-evolved"
+                        checked={excludeNotFullyEvolved}
+                        onChange={handleExcludeNotFullyEvolvedChange}
                         className="checkbox-input"
                         style={{ marginLeft: '20px' }}
                     />
-                    <label htmlFor="exclude-nfe" className="checkbox-label">
-                        Exclude NFE
-                    </label>
-
-                    <input
-                        type="checkbox"
-                        id="exclude-lc"
-                        checked={excludeLC}
-                        onChange={handleExcludeLCChange}
-                        className="checkbox-input"
-                        style={{ marginLeft: '20px' }}
-                    />
-                    <label htmlFor="exclude-lc" className="checkbox-label">
-                        Exclude LC
+                    <label htmlFor="exclude-not-fully-evolved" className="checkbox-label">
+                        Exclude Not Fully Evolved
                     </label>
                 </div>
                 <button onClick={searchLoomians}>Search Loomians</button>
@@ -167,10 +149,10 @@ function MovesetSearchCalculator() {
                     ) : (
                         <div className="loomian-grid">
                             {searchResults.map(loomian => (
-                                <div key={loomian.name} className="loomian">
+                                <LoomianHoverCard key={loomian.name} name={loomian.name} className="loomian">
                                     <img src={loomian.icon} alt={loomian.name} className="loomian-icon" />
                                     <span>{loomian.name}</span>
-                                </div>
+                                </LoomianHoverCard>
                             ))}
                         </div>
                     )}

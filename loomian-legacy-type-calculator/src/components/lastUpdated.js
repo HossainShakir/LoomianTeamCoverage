@@ -4,6 +4,8 @@ import '../App.css';
 const changelog = `
 - Added uhnne fair loomians (icons to be added)
 - Added route 9 loomian icons
+- UI update
+- LC and NFE combined to Not Fully Evolved
 - Filled in most missing data
 - Fixed multiple visual bugs
 - Fixed issues with type-affecting abilities

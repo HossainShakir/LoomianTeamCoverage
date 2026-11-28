@@ -37,6 +37,8 @@ function toListEntry(key, l) {
         primaryType,
         secondaryType,
         tier: l.tier,
+        // LC and NFE are treated the same: anything that can still evolve.
+        notFullyEvolved: Boolean(l.tier) || l.finalEvo === false,
         icon: getIcon(l.icon || key),
         moves: l.movepool || [],
         stats: {

@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { loomianList } from './gameData';
+import LoomianHoverCard from './LoomianHoverCard';
 import '../App.css';
 
 const LoomianDropdown = ({ selectedLoomian, onSelectLoomian }) => {
@@ -51,13 +52,14 @@ const LoomianDropdown = ({ selectedLoomian, onSelectLoomian }) => {
                     <div className="dropdown-options">
                         {filteredLoomians.length > 0 ? (
                             filteredLoomians.map((loomian) => (
-                                <div
+                                <LoomianHoverCard
                                     key={loomian.name}
+                                    name={loomian.name}
                                     className="dropdown-option"
                                     onClick={() => handleLoomianSelect(loomian.name)}
                                 >
                                     {loomian.name}
-                                </div>
+                                </LoomianHoverCard>
                             ))
                         ) : (
                             <div className="dropdown-no-options">No Loomians found</div>

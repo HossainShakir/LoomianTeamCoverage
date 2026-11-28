@@ -6,6 +6,7 @@ const TypeBadge = ({ type, text }) => {
 
     return (
         <span
+            className="type-badge-chip"
             style={{
                 backgroundColor: color,
                 color: textColor,
