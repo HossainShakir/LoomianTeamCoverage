@@ -6753,7 +6753,14 @@ var loomians = {
             attackR: 66,
             defenseR: 96,
             speed: 100
-        }
+        },
+        movepool: [
+            "Baffle", "Bamboozle", "Barbs", "Battle Chime", "Body Slam", "Bulk Up", "Chilly Chomp",
+            "Chomp", "Dark Surge", "Dodge", "Flurry", "Frost Beam", "Frost Breath", "Gnarly Gash",
+            "Gnaw", "Ice Hammer", "Icicle Trap", "Ill Will", "Mega Chomp", "Metal Shriek",
+            "Primal Slash", "Provoke", "Slap Down", "Sleet Shot", "Spare", "Spike Rush",
+            "Square One", "Stretch", "Vice Jaws", "Wonder Herb", "Ruthless Feast"
+        ]
     },
 
     leopaw: {
@@ -7835,6 +7842,8 @@ var loomians = {
     terracolt: {
         name: "Terracolt",
         types: ["Fire", "Earth"],
+        abilities: ["Power Legs","Rush Hour"],
+        sAbility: ["Confidence"],
         finalEvo: false,
         tier: "NFE",
         weight: 40,
@@ -7847,12 +7856,21 @@ var loomians = {
             attackR: 46,
             defenseR: 42,
             speed: 68
-        }
+        },
+        movepool: [
+            "Blaze Rush", "Blaze of Glory", "Body Crash", "Body Slam", "Brace", "Clay Slap", "Dodge",
+            "Earthquake", "Fire Breath", "Fire Slam", "Flaming Kick", "Headbutt", "Heat Wave",
+            "Heavy Bash", "Ill Will", "Magma Block", "Mega Kick", "Mud Spatter", "Mudslide",
+            "Pebble Toss", "Preemptive Strike", "Provoke", "Quick Pounce", "Raging Flame",
+            "Raging Tackle", "Scapegoat", "Singe", "Spare", "Stretch", "Tamp", "Teamwork", "Tribute"
+        ]
     },
 
     broncotta: {
         name: "Broncotta",
         types: ["Fire", "Earth"],
+        abilities: ["Power Legs","Rush Hour"],
+        sAbility: ["Confidence"],
         weight: 158,
         height: 80,
         baseStats: {
@@ -7863,12 +7881,22 @@ var loomians = {
             attackR: 58,
             defenseR: 61,
             speed: 102
-        }
+        },
+        movepool: [
+            "Blaze Rush", "Blaze of Glory", "Body Crash", "Body Slam", "Brace", "Capriole",
+            "Clay Slap", "Dodge", "Earthquake", "Fire Breath", "Fire Slam", "Flaming Kick",
+            "Headbutt", "Heat Wave", "Heavy Bash", "Ill Will", "Magma Block", "Mega Kick",
+            "Mud Spatter", "Mudslide", "Pebble Toss", "Preemptive Strike", "Provoke", "Quick Pounce",
+            "Raging Flame", "Raging Tackle", "Scapegoat", "Singe", "Spare", "Stretch", "Tamp",
+            "Teamwork", "Tribute"
+        ]
     },
 
     minink: {
         name: "Minink",
         types: ["Simple"],
+        abilities: ["Aggressive","Ambush"],
+        sAbility: ["Rush Hour"],
         finalEvo: false,
         tier: "NFE",
         weight: 6,
@@ -7881,12 +7909,20 @@ var loomians = {
             attackR: 41,
             defenseR: 52,
             speed: 68
-        }
+        },
+        movepool: [
+            "Bait", "Bamboozle", "Barter", "Body Slam", "Burrow", "Chomp", "Dodge", "Eerie Stare",
+            "Examine", "Gnaw", "Ill Will", "Mega Chomp", "Power Focus", "Preemptive Strike",
+            "Provoke", "Quick Pounce", "Raging Tackle", "Rejuvenate", "Rogue Assault", "Rough Up",
+            "Slash", "Spare", "Stare", "Stretch", "Swat", "Swipe", "Teamwork", "Tear Down"
+        ]
     },
 
     erspring: {
         name: "Erspring",
         types: ["Simple"],
+        abilities: ["Aggressive","Ambush"],
+        sAbility: ["Rush Hour"],
         otherForms: ["Erspring-Springpop"],
         weight: 26,
         height: 67,
@@ -7898,7 +7934,13 @@ var loomians = {
             attackR: 54,
             defenseR: 72,
             speed: 94
-        }
+        },
+        movepool: [
+            "Bait", "Bamboozle", "Barter", "Body Slam", "Burrow", "Chomp", "Dodge", "Eerie Stare",
+            "Examine", "Gnaw", "Ill Will", "Mega Chomp", "Power Focus", "Preemptive Strike",
+            "Provoke", "Quick Pounce", "Raging Tackle", "Rejuvenate", "Rogue Assault", "Rough Up",
+            "Slash", "Spare", "Stalk", "Stare", "Stretch", "Swat", "Swipe", "Teamwork", "Tear Down"
+        ]
     },
 
     'erspring-springpop': {
@@ -7918,12 +7960,21 @@ var loomians = {
             attackR: 54,
             defenseR: 92,
             speed: 74
-        }
+        },
+        movepool: [
+            "Bait", "Bamboozle", "Barter", "Body Slam", "Burrow", "Chomp", "Dodge", "Eerie Stare",
+            "Examine", "Gnaw", "Ill Will", "Mega Chomp", "Power Focus", "Preemptive Strike",
+            "Provoke", "Quick Pounce", "Raging Tackle", "Rejuvenate", "Rogue Assault", "Rough Up",
+            "Slash", "Spare", "Stalk", "Stare", "Stretch", "Swat", "Swipe", "Teamwork", "Tear Down",
+            "Spring-Loaded Smash"
+        ]
     },
 
     'wolkin-metal': {
         name: "Wolkin-Metal",
         types: ["Simple", "Metal"],
+        abilities: ["Finesse","Dust Devil"],
+        sAbility: ["Combative"],
         otherForms: ["Wolkin-Ice"],
         finalEvo: false,
         tier: "NFE",
@@ -7938,12 +7989,20 @@ var loomians = {
             attackR: 36,
             defenseR: 41,
             speed: 69
-        }
+        },
+        movepool: [
+            "Barbs", "Bash", "Body Slam", "Brace", "Bulk Up", "Counter Assault", "Dodge", "Growl",
+            "Heavy Bash", "Ill Will", "Metal Swipes", "Pounce", "Power Focus", "Quick Pounce",
+            "Rocket Jab", "Rogue Assault", "Rough Up", "Scapegoat", "Slash", "Spare",
+            "Steel Crusher", "Swipe", "Vice Jaws", "Radiant Rush"
+        ]
     },
 
     'wolkin-ice': {
         name: "Wolkin-Ice",
         types: ["Simple", "Ice"],
+        abilities: ["Finesse","Arctic"],
+        sAbility: ["Combative"],
         baseSpecies: "Wolkin-Metal",
         finalEvo: false,
         tier: "NFE",
@@ -7958,12 +8017,20 @@ var loomians = {
             attackR: 36,
             defenseR: 41,
             speed: 69
-        }
+        },
+        movepool: [
+            "Body Slam", "Brace", "Bulk Up", "Chilly Chomp", "Counter Assault", "Dodge", "Flurry",
+            "Frost Breath", "Growl", "Icicle Fangs", "Icicle Trap", "Icicle Tremor", "Ill Will",
+            "Mega Chomp", "Pounce", "Power Focus", "Quick Pounce", "Rogue Assault", "Rough Up",
+            "Scapegoat", "Slash", "Spare", "Spike Rush", "Swipe", "Frost Beam"
+        ]
     },
 
     'fenreign-metal': {
         name: "Fenreign-Metal",
         types: ["Metal", "Simple"],
+        abilities: ["Finesse","Dust Devil"],
+        sAbility: ["Combative"],
         otherForms: ["Fenreign-Ice", "Fenreign-Solmane", "Fenreign-Lunamane"],
         weight: 24,
         height: 51,
@@ -7976,7 +8043,13 @@ var loomians = {
             attackR: 54,
             defenseR: 64,
             speed: 102
-        }
+        },
+        movepool: [
+            "Body Slam", "Bulk Up", "Counter Assault", "Dodge", "Ill Will", "Rogue Assault",
+            "Rough Up", "Scapegoat", "Spare", "Steel Crusher", "Vice Jaws", "Growl", "Pounce",
+            "Metal Swipes", "Brace", "Quick Pounce", "Bash", "Barbs", "Swipe", "Heavy Bash",
+            "Power Focus", "Slash", "Rocket Jab", "Radiant Rush", "Binding Oath"
+        ]
     },
 
     'fenreign-solmane': {
@@ -7996,12 +8069,20 @@ var loomians = {
             attackR: 54,
             defenseR: 64,
             speed: 117
-        }
+        },
+        movepool: [
+            "Body Slam", "Bulk Up", "Counter Assault", "Dodge", "Ill Will", "Rogue Assault",
+            "Rough Up", "Scapegoat", "Spare", "Steel Crusher", "Vice Jaws", "Growl", "Pounce",
+            "Metal Swipes", "Brace", "Quick Pounce", "Bash", "Barbs", "Swipe", "Heavy Bash",
+            "Power Focus", "Slash", "Rocket Jab", "Radiant Rush", "Binding Oath", "Steelspine Surge"
+        ]
     },
 
     'fenreign-ice': {
         name: "Fenreign-Ice",
         types: ["Ice", "Simple"],
+        abilities: ["Finesse","Arctic"],
+        sAbility: ["Combative"],
         baseSpecies: "Fenreign-Metal",
         weight: 24,
         height: 51,
@@ -8014,7 +8095,13 @@ var loomians = {
             attackR: 54,
             defenseR: 64,
             speed: 102
-        }
+        },
+        movepool: [
+            "Body Slam", "Bulk Up", "Counter Assault", "Dodge", "Icicle Fangs", "Icicle Tremor",
+            "Ill Will", "Mega Chomp", "Rogue Assault", "Rough Up", "Scapegoat", "Spare", "Growl",
+            "Pounce", "Flurry", "Brace", "Quick Pounce", "Frost Breath", "Icicle Trap", "Swipe",
+            "Chilly Chomp", "Power Focus", "Slash", "Spike Rush", "Frost Beam", "Binding Oath"
+        ]
     },
 
     'fenreign-lunamane': {
@@ -8034,12 +8121,21 @@ var loomians = {
             attackR: 54,
             defenseR: 64,
             speed: 117
-        }
+        },
+        movepool: [
+            "Body Slam", "Bulk Up", "Counter Assault", "Dodge", "Icicle Fangs", "Icicle Tremor",
+            "Ill Will", "Mega Chomp", "Rogue Assault", "Rough Up", "Scapegoat", "Spare", "Growl",
+            "Pounce", "Flurry", "Brace", "Quick Pounce", "Frost Breath", "Icicle Trap", "Swipe",
+            "Chilly Chomp", "Power Focus", "Slash", "Spike Rush", "Frost Beam", "Binding Oath",
+            "Frostspine Surge"
+        ]
     },
 
     vermador: {
         name: "Vermador",
         types: ["Brawler", "Earth"],
+        abilities: ["Power Claw","Clingy"],
+        sAbility: ["Devious"],
         weight: 44,
         height: 50,
         baseStats: {
@@ -8050,12 +8146,21 @@ var loomians = {
             attackR: 34,
             defenseR: 81,
             speed: 71
-        }
+        },
+        movepool: [
+            "Body Slam", "Bulk Up", "Clay Slap", "Dodge", "Double Swipe", "Drudge", "Earthquake",
+            "Gnarly Gash", "Ill Will", "Mega Punch", "Muck Buck", "Mud Spatter", "Mudslide",
+            "Pebble Toss", "Pep Jab", "Preemptive Strike", "Primal Slash", "Punch", "Quick Pounce",
+            "Quick Punch", "Raging Tackle", "Rogue Assault", "Scapegoat", "Sharpen", "Slash",
+            "Spare", "Stare", "Strike", "Swat", "Swipe", "Tamp", "Vital Jab"
+        ]
     },
 
     puppear: {
         name: "Puppear",
         types: ["Plant", "Earth"],
+        abilities: ["Adorable","Dirt Dash"],
+        sAbility: ["Repugnant"],
         finalEvo: false,
         tier: "NFE",
         weight: 5,
@@ -8068,12 +8173,21 @@ var loomians = {
             attackR: 36,
             defenseR: 40,
             speed: 42
-        }
+        },
+        movepool: [
+            "Body Slam", "Bulk Up", "Burrow", "Bush Whack", "Clay Slap", "Dodge", "Earthquake",
+            "Gnaw", "Ill Will", "Life Drain", "Muck Buck", "Mud Spatter", "Mudslide", "Pebble Toss",
+            "Petal Pummel", "Photosynthesis", "Pine Shot", "Poison", "Raging Tackle", "Safeguard",
+            "Sap Plant", "Slash", "Spare", "Swipe", "Teamwork", "Thistle Slash", "Timber Thrash",
+            "Trip Root", "Undermine", "Venom Slash", "Vine Lash"
+        ]
     },
 
     pubble: {
         name: "Pubble",
         types: ["Plant", "Earth"],
+        abilities: ["Sharp Claws","Dirt Dash"],
+        sAbility: ["Repugnant"],
         finalEvo: false,
         tier: "NFE",
         weight: 34,
@@ -8086,12 +8200,21 @@ var loomians = {
             attackR: 48,
             defenseR: 61,
             speed: 51
-        }
+        },
+        movepool: [
+            "Body Slam", "Bulk Up", "Burrow", "Bush Whack", "Clay Slap", "Dodge", "Earthquake",
+            "Gnaw", "Ill Will", "Life Drain", "Muck Buck", "Mud Spatter", "Mudslide", "Pebble Toss",
+            "Petal Pummel", "Photosynthesis", "Pine Shot", "Poison", "Raging Tackle", "Safeguard",
+            "Sap Plant", "Slash", "Spare", "Swipe", "Teamwork", "Thistle Slash", "Timber Thrash",
+            "Trip Root", "Undermine", "Venom Slash", "Vine Lash", "Wonder Herb"
+        ]
     },
 
     pompamol: {
         name: "Pompamol",
         types: ["Plant", "Earth"],
+        abilities: ["Sharp Claws","Dirt Dash"],
+        sAbility: ["Repugnant"],
         weight: 55,
         height: 63,
         baseStats: {
@@ -8102,12 +8225,22 @@ var loomians = {
             attackR: 62,
             defenseR: 76,
             speed: 60
-        }
+        },
+        movepool: [
+            "Body Slam", "Briar Block", "Bulk Up", "Burrow", "Bush Whack", "Clay Slap", "Dodge",
+            "Earthquake", "Gnaw", "Ill Will", "Life Drain", "Muck Buck", "Mud Spatter", "Mudslide",
+            "Pebble Toss", "Petal Pummel", "Photosynthesis", "Pine Shot", "Poison", "Raging Tackle",
+            "Safeguard", "Sap Plant", "Slash", "Spare", "Swipe", "Teamwork", "Thistle Slash",
+            "Timber Sweep", "Timber Thrash", "Trip Root", "Undermine", "Venom Slash", "Vine Lash",
+            "Wonder Herb"
+        ]
     },
 
     cubscoot: {
         name: "Cubscoot",
         types: ["Simple"],
+        abilities: ["Confidence","Vigorous"],
+        sAbility: ["Finesse"],
         finalEvo: false,
         tier: "NFE",
         weight: 10,
@@ -8120,12 +8253,21 @@ var loomians = {
             attackR: 30,
             defenseR: 47,
             speed: 44
-        }
+        },
+        movepool: [
+            "Barter", "Body Crash", "Bulk Up", "Burrow", "Chomp", "Clay Slap", "Daydream", "Dodge",
+            "Growl", "Ill Will", "Mega Punch", "Muck Buck", "Mud Spatter", "Nab", "Pep Jab",
+            "Raging Tackle", "Rogue Assault", "Safeguard", "Sharpen", "Spare", "Strike", "Swipe",
+            "Slash", "Bamboozle", "Rough Up", "Brawn Boost", "Body Slam", "Mega Chomp", "Earthquake",
+            "Gnarly Gash"
+        ]
     },
 
     grizzol: {
         name: "Grizzol",
         types: ["Simple"],
+        abilities: ["Confidence","Vigorous"],
+        sAbility: ["Finesse"],
         finalEvo: false,
         tier: "NFE",
         weight: 44,
@@ -8138,12 +8280,21 @@ var loomians = {
             attackR: 38,
             defenseR: 53,
             speed: 57
-        }
+        },
+        movepool: [
+            "Bamboozle", "Barter", "Body Crash", "Brawn Boost", "Bulk Up", "Dodge", "Ill Will",
+            "Mega Punch", "Muck Buck", "Mud Spatter", "Nab", "Pep Jab", "Raging Tackle",
+            "Rogue Assault", "Safeguard", "Slash", "Slumber", "Spare", "Daydream", "Strike", "Growl",
+            "Chomp", "Burrow", "Swipe", "Clay Slap", "Sharpen", "Rough Up", "Body Slam",
+            "Mega Chomp", "Earthquake", "Gnarly Gash"
+        ]
     },
 
     grizurus: {
         name: "Grizurus",
         types: ["Simple", "Brawler"],
+        abilities: ["Vigorous","Confidence"],
+        sAbility: ["Finesse"],
         weight: 181,
         height: 73,
         baseStats: {
@@ -8154,12 +8305,21 @@ var loomians = {
             attackR: 43,
             defenseR: 67,
             speed: 65
-        }
+        },
+        movepool: [
+            "All or Nothing", "Barter", "Body Crash", "Body Slam", "Brawn Boost", "Bulk Up", "Dodge",
+            "Earthquake", "Ill Will", "Mega Chomp", "Mega Punch", "Muck Buck", "Mud Spatter", "Nab",
+            "Pep Jab", "Raging Tackle", "Rogue Assault", "Safeguard", "Spare", "Slumber", "Daydream",
+            "Strike", "Growl", "Chomp", "Burrow", "Swipe", "Clay Slap", "Sharpen", "Slash",
+            "Bamboozle", "Rough Up", "Gnarly Gash"
+        ]
     },
 
     larvoll: {
         name: "Larvoll",
         types: ["Bug"],
+        abilities: ["Sob","Odd Husk"],
+        sAbility: ["Premonition"],
         finalEvo: false,
         tier: "NFE",
         weight: 4,
@@ -8172,12 +8332,18 @@ var loomians = {
             attackR: 5,
             defenseR: 10,
             speed: 5
-        }
+        },
+        movepool: [
+            "Barbs", "Brace", "Bug Bite", "Bulk Up", "Dodge", "Gnaw", "Ill Will", "Metal Shriek",
+            "Parasitize", "Pester", "Pheroblast", "Spare", "Tamp", "Tribute"
+        ]
     },
 
     helmant: {
         name: "Helmant",
         types: ["Bug", "Metal"],
+        abilities: ["Puncture","Battle Armor"],
+        sAbility: ["Combative"],
         weight: 34,
         height: 42,
         baseStats: {
@@ -8188,12 +8354,19 @@ var loomians = {
             attackR: 39,
             defenseR: 81,
             speed: 91
-        }
+        },
+        movepool: [
+            "Barbs", "Bequeath", "Brace", "Bug Bite", "Bulk Up", "Counter Poise", "Dodge", "Gnaw",
+            "Ill Will", "Lunge", "Mandible Crusher", "Mega Chomp", "Metal Shriek", "Parasitize",
+            "Pester", "Pheroblast", "Spare", "Tamp", "Tribute", "Vice Jaws"
+        ]
     },
 
     regaliant: {
         name: "Regaliant",
         types: ["Bug", "Metal"],
+        abilities: ["Mesmerizing","Battle Armor"],
+        sAbility: ["Wise"],
         gender: "Female",
         weight: 30,
         height: 51,
@@ -8205,12 +8378,19 @@ var loomians = {
             attackR: 44,
             defenseR: 111,
             speed: 51
-        }
+        },
+        movepool: [
+            "Barbs", "Bequeath", "Brace", "Bug Bite", "Bulk Up", "Counter Poise", "Dodge", "Gnaw",
+            "Ill Will", "Lunge", "Mega Chomp", "Metal Shriek", "Parasitize", "Pester", "Pheroblast",
+            "Skilled Swipe", "Spare", "Tamp", "Tribute", "Vice Jaws"
+        ]
     },
 
     spinette: {
         name: "Spinette",
         types: ["Bug"],
+        abilities: ["Adorable","Sticky"],
+        sAbility: ["Demanding"],
         finalEvo: false,
         tier: "NFE",
         weight: 4,
@@ -8223,12 +8403,20 @@ var loomians = {
             attackR: 33,
             defenseR: 40,
             speed: 57
-        }
+        },
+        movepool: [
+            "Bamboozle", "Baneful Bash", "Body Crash", "Body Slam", "Bug Bite", "Bulk Up", "Chomp",
+            "Clay Slap", "Dodge", "Earthquake", "Gain Drain", "Ill Will", "Lunge", "Mega Chomp",
+            "Parasitize", "Pestilence", "Poison", "Provoke", "Quick Pounce", "Raging Tackle",
+            "Slap Down", "Spare", "Stare", "Tear Down", "Tricky Tactics", "Web Shot"
+        ]
     },
 
     spinder: {
         name: "Spinder",
         types: ["Bug"],
+        abilities: ["Adorable","Sticky"],
+        sAbility: ["Demanding"],
         finalEvo: false,
         tier: "NFE",
         weight: 17,
@@ -8241,12 +8429,20 @@ var loomians = {
             attackR: 54,
             defenseR: 53,
             speed: 68
-        }
+        },
+        movepool: [
+            "Bamboozle", "Baneful Bash", "Body Crash", "Body Slam", "Bulk Up", "Clay Slap", "Dodge",
+            "Earthquake", "Gain Drain", "Ill Will", "Lunge", "Mega Chomp", "Parasitize", "Poison",
+            "Provoke", "Raging Tackle", "Slap Down", "Spare", "Tear Down", "Tricky Tactics",
+            "Venom Chomp", "Stare", "Bug Bite", "Web Shot", "Chomp", "Pestilence", "Quick Pounce"
+        ]
     },
 
     silegant: {
         name: "Silegant",
         types: ["Bug", "Dark"],
+        abilities: ["Adorable","Sticky"],
+        sAbility: ["Demanding"],
         weight: 22,
         height: 51,
         baseStats: {
@@ -8257,12 +8453,21 @@ var loomians = {
             attackR: 66,
             defenseR: 78,
             speed: 79
-        }
+        },
+        movepool: [
+            "Bamboozle", "Baneful Bash", "Body Crash", "Bulk Up", "Clay Slap", "Dodge", "Earthquake",
+            "Enamor", "Gain Drain", "Ill Will", "Lunge", "Mega Chomp", "Parasitize", "Raging Tackle",
+            "Slap Down", "Spare", "Stealth Assault", "Tear Down", "Tricky Tactics", "Stare",
+            "Bug Bite", "Web Shot", "Chomp", "Pestilence", "Quick Pounce", "Venom Chomp", "Provoke",
+            "Body Slam", "Poison"
+        ]
     },
 
     trilobit: {
         name: "Trilobit",
         types: ["Bug"],
+        abilities: ["Stoked","Combative"],
+        sAbility: ["Protective Shell"],
         finalEvo: false,
         tier: "NFE",
         gender: "Female",
@@ -8276,12 +8481,20 @@ var loomians = {
             attackR: 26,
             defenseR: 46,
             speed: 57
-        }
+        },
+        movepool: [
+            "Blaze Chomp", "Blaze Rush", "Blaze of Glory", "Body Crash", "Body Slam", "Bug Bite",
+            "Burrow", "Charred Claws", "Counter Poise", "Dodge", "Earthquake", "Fire Slam",
+            "Headbutt", "Ill Will", "Lunge", "Mud Spatter", "Pester", "Pestilence", "Provoke",
+            "Rogue Assault", "Spare", "Stare", "Tamp"
+        ]
     },
 
     skirmapod: {
         name: "Skirmapod",
         types: ["Bug", "Brawler"],
+        abilities: ["Stoked","Combative"],
+        sAbility: ["Protective Shell"],
         gender: "Female",
         weight: 38,
         height: 58,
@@ -8293,12 +8506,21 @@ var loomians = {
             attackR: 53,
             defenseR: 72,
             speed: 87
-        }
+        },
+        movepool: [
+            "Blaze Chomp", "Blaze Punch", "Blaze Rush", "Blaze of Glory", "Body Crash", "Body Slam",
+            "Bug Bite", "Bulk Up", "Burrow", "Charred Claws", "Counter Assault", "Counter Poise",
+            "Dodge", "Earthquake", "Fire Slam", "Headbutt", "Ill Will", "Lunge", "Mega Punch",
+            "Mud Spatter", "Pester", "Pestilence", "Provoke", "Rogue Assault", "Spare", "Stare",
+            "Tamp"
+        ]
     },
 
     curccul: {
         name: "Curccul",
         types: ["Bug"],
+        abilities: ["Vivid Sight","Glide"],
+        sAbility: ["High-Strung"],
         finalEvo: false,
         tier: "NFE",
         weight: 3,
@@ -8311,12 +8533,20 @@ var loomians = {
             attackR: 26,
             defenseR: 43,
             speed: 57
-        }
+        },
+        movepool: [
+            "Air Blade", "Air Shot", "Augment", "Body Slam", "Bug Bite", "Bulk Up", "Dodge",
+            "Double Beat", "Dragon Horn", "Examine", "Gnaw", "Headbutt", "Ill Will", "Lunge",
+            "Outburst", "Pester", "Power Focus", "Primal Slash", "Raging Tackle", "Spare", "Stare",
+            "Tear Down", "Typhoon", "Wing Slap"
+        ]
     },
 
     culstrum: {
         name: "Culstrum",
         types: ["Bug"],
+        abilities: ["Extended Reach","Vivid Sight"],
+        sAbility: ["High-Strung"],
         finalEvo: false,
         tier: "NFE",
         weight: 8,
@@ -8329,12 +8559,20 @@ var loomians = {
             attackR: 41,
             defenseR: 61,
             speed: 73
-        }
+        },
+        movepool: [
+            "Air Blade", "Augment", "Body Slam", "Bulk Up", "Dodge", "Ill Will", "Lunge", "Outburst",
+            "Power Focus", "Primal Slash", "Raging Tackle", "Slash", "Spare", "Tear Down", "Typhoon",
+            "Stare", "Gnaw", "Bug Bite", "Air Shot", "Examine", "Headbutt", "Pester", "Wing Slap",
+            "Double Beat", "Dragon Horn"
+        ]
     },
 
     culiosaur: {
         name: "Culiosaur",
         types: ["Bug", "Ancient"],
+        abilities: ["Vivid Sight","Extended Reach"],
+        sAbility: ["High-Strung"],
         weight: 222,
         height: 161,
         baseStats: {
@@ -8345,12 +8583,20 @@ var loomians = {
             attackR: 54,
             defenseR: 82,
             speed: 73
-        }
+        },
+        movepool: [
+            "Augment", "Body Slam", "Bulk Up", "Dodge", "Double Beat", "Dragon Horn", "Ill Will",
+            "Lunge", "Outburst", "Primal Slash", "Raging Tackle", "Savage Horn", "Spare", "Typhoon",
+            "Slash", "Stare", "Gnaw", "Bug Bite", "Air Shot", "Examine", "Headbutt", "Pester",
+            "Wing Slap", "Power Focus", "Air Blade", "Tear Down"
+        ]
     },
 
     esperae: {
         name: "Esperae",
         types: ["Mind"],
+        abilities: ["Quick Recovery","Expertise"],
+        sAbility: ["Sendoff"],
         finalEvo: false,
         tier: "NFE",
         weight: 10,
@@ -8363,12 +8609,20 @@ var loomians = {
             attackR: 41,
             defenseR: 82,
             speed: 47
-        }
+        },
+        movepool: [
+            "Augment", "Barter", "Brainwash", "Dodge", "Empathize", "Examine", "Flabbergast",
+            "Harmonious Chord", "Health Gift", "Hypnotize", "Mind Drain", "Mind's Eye",
+            "Peace Of Mind", "Pheroblast", "Psycho Blast", "Rejuvenate", "Repeating Tune",
+            "Resonate", "Safeguard", "Shriek", "Spare", "Teamwork", "Tribute", "Wonder Herb"
+        ]
     },
 
     infaella: {
         name: "Infaella",
         types: ["Mind", "Light"],
+        abilities: ["Quick Recovery","Medic"],
+        sAbility: ["Sendoff"],
         weight: 20,
         height: 49,
         baseStats: {
@@ -8379,12 +8633,21 @@ var loomians = {
             attackR: 79,
             defenseR: 128,
             speed: 57
-        }
+        },
+        movepool: [
+            "Augment", "Barter", "Brainwash", "Dodge", "Empathize", "Energy Surge", "Examine",
+            "Flabbergast", "Gamma Pulse", "Harmonious Chord", "Health Gift", "Hypnotize",
+            "Mind Drain", "Mind's Eye", "Peace Of Mind", "Pheroblast", "Psycho Blast", "Rejuvenate",
+            "Repeating Tune", "Resonate", "Safeguard", "Serene Gift", "Shine", "Shriek", "Spare",
+            "Teamwork", "Tribute", "Wonder Herb"
+        ]
     },
 
     ponite: {
         name: "Ponite",
         types: ["Light"],
+        abilities: ["Surrogate","Radiance"],
+        sAbility: ["Seize"],
         finalEvo: false,
         tier: "NFE",
         weight: 25,
@@ -8397,12 +8660,20 @@ var loomians = {
             attackR: 44,
             defenseR: 42,
             speed: 71
-        }
+        },
+        movepool: [
+            "Bait", "Blindspot Batter", "Body Slam", "Brace", "Bulk Up", "Dazzling Barrage", "Dodge",
+            "Empathize", "Flash", "Flash 'n Flee", "Gamma Pulse", "Headbutt", "Health Gift",
+            "Judgement", "Nova Blast", "Pounce", "Quick Pounce", "Radiant Rush", "Savage Horn",
+            "Sharpen", "Shine", "Spare", "Teamwork", "Tear Down", "Tribute"
+        ]
     },
 
     krystallion: {
         name: "Krystallion",
         types: ["Light", "Metal"],
+        abilities: ["Surrogate","Dauntless"],
+        sAbility: ["Seize"],
         weight: 135,
         height: 88,
         baseStats: {
@@ -8413,12 +8684,21 @@ var loomians = {
             attackR: 62,
             defenseR: 66,
             speed: 99
-        }
+        },
+        movepool: [
+            "Bait", "Blindspot Batter", "Body Slam", "Brace", "Bulk Up", "Dazzling Barrage", "Dodge",
+            "Empathize", "Flash", "Flash 'n Flee", "Gamma Pulse", "Headbutt", "Health Gift",
+            "Heavy Bash", "Judgement", "Nova Blast", "Pounce", "Quick Pounce", "Radiant Rush",
+            "Savage Horn", "Sharpen", "Shine", "Spare", "Steel Crusher", "Steel Grit", "Teamwork",
+            "Tear Down", "Tribute", "Vice Jaws", "Bash"
+        ]
     },
 
     sylphairi: {
         name: "Sylphairi",
         types: ["Air"],
+        abilities: ["Air Guard"],
+        sAbility: ["Locked In"],
         finalEvo: false,
         tier: "NFE",
         weight: 3,
@@ -8431,12 +8711,21 @@ var loomians = {
             attackR: 37,
             defenseR: 63,
             speed: 52
-        }
+        },
+        movepool: [
+            "Air Blade", "Air Shot", "Aura Burst", "Bequeath", "Body Slam", "Boom Bash",
+            "Brain Exercise", "Cyclone Slam", "Dodge", "Double Beat", "Enamor", "Examine",
+            "Gale Force", "Hook Wave", "Jet Stream", "Nosedive", "Power Focus", "Raging Howl",
+            "Raging Tackle", "Rejuvenate", "Repeating Tune", "Resonate", "Rough Up", "Shadowbox",
+            "Shriek", "Slash", "Spare", "Swat", "Teamwork", "Tone Barrier", "Typhoon", "Vital Surge"
+        ]
     },
 
     sylphae: {
         name: "Sylphae",
         types: ["Air"],
+        abilities: ["Air Guard"],
+        sAbility: ["Locked In"],
         finalEvo: false,
         tier: "NFE",
         weight: 7,
@@ -8449,12 +8738,22 @@ var loomians = {
             attackR: 72,
             defenseR: 79,
             speed: 81
-        }
+        },
+        movepool: [
+            "Air Blade", "Air Shot", "Aura Burst", "Bequeath", "Body Slam", "Boom Bash",
+            "Brain Exercise", "Cyclone Slam", "Dissipate", "Dodge", "Double Beat", "Enamor",
+            "Examine", "Gale Force", "Hook Wave", "Jet Stream", "Nosedive", "Power Focus",
+            "Raging Howl", "Raging Tackle", "Rejuvenate", "Repeating Tune", "Resonate", "Rough Up",
+            "Shadowbox", "Shriek", "Slash", "Spare", "Swat", "Teamwork", "Tone Barrier", "Typhoon",
+            "Vital Surge"
+        ]
     },
 
     sylphyr: {
         name: "Sylphyr",
         types: ["Air", "Brawler"],
+        abilities: ["Air Guard"],
+        sAbility: ["Locked In"],
         weight: 19,
         height: 74,
         baseStats: {
@@ -8465,12 +8764,22 @@ var loomians = {
             attackR: 99,
             defenseR: 100,
             speed: 105
-        }
+        },
+        movepool: [
+            "Air Blade", "Air Shot", "Aura Burst", "Bequeath", "Body Slam", "Boom Bash",
+            "Brain Exercise", "Cyclone Slam", "Discipline", "Dissipate", "Dodge", "Double Beat",
+            "Enamor", "Examine", "Gale Force", "Hook Wave", "Jet Stream", "Nosedive", "Power Focus",
+            "Raging Howl", "Raging Tackle", "Rejuvenate", "Repeating Tune", "Resonate", "Rough Up",
+            "Shadowbox", "Shriek", "Slash", "Spare", "Swat", "Teamwork", "Tone Barrier", "Typhoon",
+            "Vital Surge"
+        ]
     },
 
     humby: {
         name: "Humby",
         types: ["Air"],
+        abilities: ["Combative","Finesse"],
+        sAbility: ["Confidence"],
         finalEvo: false,
         tier: "NFE",
         weight: 1,
@@ -8483,12 +8792,20 @@ var loomians = {
             attackR: 26,
             defenseR: 59,
             speed: 70
-        }
+        },
+        movepool: [
+            "Baffle", "Body Slam", "Dodge", "Double Beat", "Drudge", "Deja Vu", "Empathize",
+            "Gale Force", "Gust", "Headbutt", "Hypnotize", "Ill Will", "Nab", "Nosedive", "Peck",
+            "Perch", "Quick Pounce", "Raging Tackle", "Scapegoat", "Scavenge", "Sharpen", "Spare",
+            "Squawk", "Strike", "Tear Down", "Typhoon"
+        ]
     },
 
     kolipeep: {
         name: "Kolipeep",
         types: ["Air"],
+        abilities: ["Combative","Finesse"],
+        sAbility: ["Confidence"],
         weight: 7,
         height: 29,
         baseStats: {
@@ -8499,12 +8816,20 @@ var loomians = {
             attackR: 52,
             defenseR: 88,
             speed: 100
-        }
+        },
+        movepool: [
+            "Baffle", "Bluster Burst", "Body Slam", "Dodge", "Double Beat", "Drudge", "Deja Vu",
+            "Empathize", "Gale Force", "Gust", "Headbutt", "Hypnotize", "Ill Will", "Nab",
+            "Nosedive", "Peck", "Perch", "Quick Pounce", "Raging Tackle", "Scapegoat", "Scavenge",
+            "Sharpen", "Spare", "Squawk", "Strike", "Tear Down", "Typhoon"
+        ]
     },
 
     cubali: {
         name: "Cubali",
         types: ["Mind", "Earth"],
+        abilities: ["Brave Cub","Confidence"],
+        sAbility: ["Wise"],
         finalEvo: false,
         tier: "NFE",
         weight: 16,
@@ -8517,12 +8842,22 @@ var loomians = {
             attackR: 62,
             defenseR: 53,
             speed: 52
-        }
+        },
+        movepool: [
+            "Body Slam", "Brainwash", "Bulk Up", "Cerebral Slash", "Clay Slap", "Dissipate", "Dodge",
+            "Deja Vu", "Earthquake", "Flabbergast", "Harmonious Chord", "Headbutt", "Health Gift",
+            "Hullabaloo", "Hypnotize", "Judgement", "Landslide", "Memorize", "Mind's Eye",
+            "Mud Spatter", "Mudslide", "Peace Of Mind", "Pebble Toss", "Pounce", "Power Focus",
+            "Psychal Chomp", "Psycho Blast", "Rejuvenate", "Resonate", "Rock Slide", "Safeguard",
+            "Spare", "Tamp", "Teamwork"
+        ]
     },
 
     psygris: {
         name: "Psygris",
         types: ["Mind", "Earth"],
+        abilities: ["Elder Mane","Confidence"],
+        sAbility: ["Wise"],
         weight: 115,
         height: 89,
         typeVariants: [{ ability: "Elder Mane", typeChart: "ElderMane" }],
@@ -8534,12 +8869,22 @@ var loomians = {
             attackR: 109,
             defenseR: 84,
             speed: 65
-        }
+        },
+        movepool: [
+            "Bane of Wielding", "Body Slam", "Bulk Up", "Dissipate", "Dodge", "Deja Vu",
+            "Earthquake", "Headbutt", "Hullabaloo", "Hypnotize", "Judgement", "Landslide",
+            "Memorize", "Mud Spatter", "Peace Of Mind", "Psychal Chomp", "Psycho Blast",
+            "Rejuvenate", "Resonate", "Rock Slide", "Safeguard", "Spare", "Tamp", "Brainwash",
+            "Pebble Toss", "Pounce", "Mind's Eye", "Teamwork", "Cerebral Slash", "Clay Slap",
+            "Harmonious Chord", "Power Focus", "Health Gift", "Flabbergast", "Mudslide"
+        ]
     },
 
     arketta: {
         name: "Arketta",
         types: ["Water", "Brawler"],
+        abilities: ["Upper Hand"],
+        sAbility: ["Guardian"],
         finalEvo: false,
         tier: "NFE",
         weight: 3,
@@ -8552,12 +8897,21 @@ var loomians = {
             attackR: 82,
             defenseR: 61,
             speed: 65
-        }
+        },
+        movepool: [
+            "Aura Burst", "Blindspot Batter", "Body Slam", "Bulk Up", "Dazzling Barrage", "Dodge",
+            "Energy Surge", "Gamma Pulse", "Headbutt", "Hook Wave", "Hydro Slash", "Hypnotize",
+            "Ill Will", "Luster Loot", "Maroon", "Mind's Eye", "Peace Of Mind", "Plunge", "Pounce",
+            "Preemptive Strike", "Provoke", "Quick Pounce", "Radiant Rush", "Rogue Assault",
+            "Rough Up", "Shine", "Spare", "Spray", "Stare", "Tsunami", "Vital Surge", "Water Bomb"
+        ]
     },
 
     brawfin: {
         name: "Brawfin",
         types: ["Water", "Brawler"],
+        abilities: ["Upper Hand"],
+        sAbility: ["Guardian"],
         finalEvo: false,
         tier: "NFE",
         weight: 26,
@@ -8570,12 +8924,22 @@ var loomians = {
             attackR: 101,
             defenseR: 78,
             speed: 85
-        }
+        },
+        movepool: [
+            "Aura Burst", "Blindspot Batter", "Body Slam", "Bulk Up", "Dazzling Barrage", "Disperse",
+            "Dodge", "Energy Surge", "Gamma Pulse", "Headbutt", "Hook Wave", "Hydro Slash",
+            "Hypnotize", "Ill Will", "Luster Loot", "Maroon", "Mind's Eye", "Peace Of Mind",
+            "Plunge", "Pounce", "Preemptive Strike", "Provoke", "Quick Pounce", "Radiant Rush",
+            "Rogue Assault", "Rough Up", "Shine", "Spare", "Spray", "Stare", "Tsunami",
+            "Vital Surge", "Water Bomb"
+        ]
     },
 
     gajahra: {
         name: "Gajahra",
         types: ["Light", "Brawler"],
+        abilities: ["Upper Hand"],
+        sAbility: ["Guardian"],
         weight: 61,
         height: 98,
         baseStats: {
@@ -8586,12 +8950,22 @@ var loomians = {
             attackR: 126,
             defenseR: 91,
             speed: 97
-        }
+        },
+        movepool: [
+            "Aura Burst", "Blindspot Batter", "Body Slam", "Bulk Up", "Dazzling Barrage", "Disperse",
+            "Dodge", "Energy Surge", "Flash 'n Flee", "Focus Beam", "Gamma Pulse", "Headbutt",
+            "Hook Wave", "Hydro Slash", "Hypnotize", "Ill Will", "Luster Loot", "Maroon",
+            "Mind's Eye", "Peace Of Mind", "Plunge", "Pounce", "Preemptive Strike", "Provoke",
+            "Quick Pounce", "Radiant Rush", "Rogue Assault", "Rough Up", "Shine", "Spare", "Spray",
+            "Stare", "Tsunami", "Vital Surge", "Water Bomb"
+        ]
     },
 
     'glintera-fire': {
         name: "Glintera-Fire",
         types: ["Earth", "Fire"],
+        abilities: ["Clutch","Tank"],
+        sAbility: ["Combative"],
         otherForms: [
             "Glintera-Water", "Glintera-Electric", "Glintera-Light", "Glintera-Dark",
             "Glintera-Fire-Geoknight", "Glintera-Water-Geoknight", "Glintera-Electric-Geoknight",
@@ -8608,16 +8982,27 @@ var loomians = {
             attackR: 60,
             defenseR: 93,
             speed: 40
-        }
+        },
+        movepool: [
+            "Bane of Haste", "Barter", "Blaze Punch", "Blaze Rush", "Blaze of Glory", "Body Slam",
+            "Boulder Blast", "Bulk Up", "Burn Up", "Burrow", "Clay Slap", "Dodge", "Earthquake",
+            "Eerie Stare", "Fire Breath", "Fire Slam", "Ill Will", "Landslide", "Magma Block",
+            "Mud Spatter", "Mudslide", "Peace Of Mind", "Pebble Toss", "Power Focus", "Raging Flame",
+            "Raging Howl", "Raging Tackle", "Rejuvenate", "Resonate", "Safeguard", "Singe", "Spare",
+            "Stare", "Tamp", "Teamwork", "Tribute", "Burn True"
+        ]
     },
 
     'glintera-water': {
         name: "Glintera-Water",
         types: ["Earth", "Water"],
+        abilities: ["Clutch","Cavernous"],
+        sAbility: ["Sponge"],
         baseSpecies: "Glintera-Fire",
         weight: 68,
         height: 30,
         icon: "glintera",
+        typeVariants: [{ ability: "Sponge", typeChart: "Sponge" }],
         baseStats: {
             hp: 111,
             energy: 75,
@@ -8626,12 +9011,22 @@ var loomians = {
             attackR: 93,
             defenseR: 96,
             speed: 40
-        }
+        },
+        movepool: [
+            "Bane of Haste", "Barter", "Body Slam", "Boulder Blast", "Bulk Up", "Burrow",
+            "Clay Slap", "Dodge", "Earthquake", "Eerie Stare", "Ill Will", "Landslide", "Maroon",
+            "Mud Spatter", "Mudslide", "Peace Of Mind", "Pebble Toss", "Plunge", "Power Focus",
+            "Raging Howl", "Raging Tackle", "Rejuvenate", "Resonate", "Safeguard", "Soft Water",
+            "Spare", "Spray", "Stare", "Tamp", "Teamwork", "Tribute", "Tsunami", "Water Bomb",
+            "Fountain Beam"
+        ]
     },
 
     'glintera-electric': {
         name: "Glintera-Electric",
         types: ["Earth", "Electric"],
+        abilities: ["Clutch","Electrify"],
+        sAbility: ["Analyze"],
         baseSpecies: "Glintera-Fire",
         weight: 68,
         height: 30,
@@ -8644,12 +9039,23 @@ var loomians = {
             attackR: 111,
             defenseR: 50,
             speed: 40
-        }
+        },
+        movepool: [
+            "Bane of Haste", "Barter", "Body Slam", "Boulder Blast", "Bulk Up", "Burrow",
+            "Clay Slap", "Dodge", "Earthquake", "Eerie Stare", "Electro Punch", "Ill Will", "Jolt",
+            "Jump Start", "Landslide", "Mud Spatter", "Mudslide", "Peace Of Mind", "Pebble Toss",
+            "Power Focus", "Power Siphon", "Precision Bolt", "Raging Howl", "Raging Tackle",
+            "Rejuvenate", "Resonate", "Safeguard", "Spare", "Stare", "Static Shock", "Stun", "Tamp",
+            "Teamwork", "Thunder Clap", "Thunder Crash", "Thunderstrike", "Tribute", "Zip-Zap",
+            "Strategic Surge"
+        ]
     },
 
     'glintera-light': {
         name: "Glintera-Light",
         types: ["Earth", "Light"],
+        abilities: ["Clutch","Mysterious Cloak"],
+        sAbility: ["Seize"],
         baseSpecies: "Glintera-Fire",
         weight: 68,
         height: 30,
@@ -8662,12 +9068,22 @@ var loomians = {
             attackR: 96,
             defenseR: 111,
             speed: 40
-        }
+        },
+        movepool: [
+            "Bane of Haste", "Barter", "Body Slam", "Boulder Blast", "Bulk Up", "Burrow",
+            "Clay Slap", "Dodge", "Earthquake", "Eerie Stare", "Energy Surge", "Flash",
+            "Gamma Pulse", "Ill Will", "Landslide", "Lightspeed Ray", "Luster Loot", "Mud Spatter",
+            "Mudslide", "Nova Blast", "Peace Of Mind", "Pebble Toss", "Power Focus", "Raging Howl",
+            "Raging Tackle", "Rejuvenate", "Resonate", "Safeguard", "Shine", "Spare", "Stare",
+            "Swiften", "Tamp", "Teamwork", "Tribute", "Glow Beam"
+        ]
     },
 
     'glintera-dark': {
         name: "Glintera-Dark",
         types: ["Earth", "Dark"],
+        abilities: ["Clutch","Bitter Touch"],
+        sAbility: ["Ignorant"],
         baseSpecies: "Glintera-Fire",
         weight: 68,
         height: 30,
@@ -8680,7 +9096,15 @@ var loomians = {
             attackR: 50,
             defenseR: 60,
             speed: 40
-        }
+        },
+        movepool: [
+            "Aggravate", "Bamboozle", "Bane of Haste", "Barter", "Body Slam", "Boulder Blast",
+            "Bulk Up", "Burrow", "Clay Slap", "Dark Surge", "Dodge", "Earthquake", "Eerie Stare",
+            "Ill Will", "Landslide", "Mud Spatter", "Mudslide", "Peace Of Mind", "Pebble Toss",
+            "Power Focus", "Provoke", "Raging Howl", "Raging Tackle", "Rant", "Rejuvenate",
+            "Resonate", "Safeguard", "Slap Down", "Spare", "Square One", "Stare", "Tamp", "Teamwork",
+            "Tribute", "Tricky Tactics", "Rancorous Rollout"
+        ]
     },
 
     'glintera-fire-geoknight': {
@@ -8701,7 +9125,15 @@ var loomians = {
             attackR: 111,
             defenseR: 111,
             speed: 70
-        }
+        },
+        movepool: [
+            "Bane of Haste", "Barter", "Blaze Punch", "Blaze Rush", "Blaze of Glory", "Body Slam",
+            "Boulder Blast", "Bulk Up", "Burn Up", "Burrow", "Clay Slap", "Dodge", "Earthquake",
+            "Eerie Stare", "Fire Breath", "Fire Slam", "Ill Will", "Landslide", "Magma Block",
+            "Mud Spatter", "Mudslide", "Peace Of Mind", "Pebble Toss", "Power Focus", "Raging Flame",
+            "Raging Howl", "Raging Tackle", "Rejuvenate", "Resonate", "Safeguard", "Singe", "Spare",
+            "Stare", "Tamp", "Teamwork", "Tribute", "Burn True", "Fusion Barrage"
+        ]
     },
 
     'glintera-water-geoknight': {
@@ -8722,7 +9154,15 @@ var loomians = {
             attackR: 111,
             defenseR: 111,
             speed: 70
-        }
+        },
+        movepool: [
+            "Bane of Haste", "Barter", "Body Slam", "Boulder Blast", "Bulk Up", "Burrow",
+            "Clay Slap", "Dodge", "Earthquake", "Eerie Stare", "Ill Will", "Landslide", "Maroon",
+            "Mud Spatter", "Mudslide", "Peace Of Mind", "Pebble Toss", "Plunge", "Power Focus",
+            "Raging Howl", "Raging Tackle", "Rejuvenate", "Resonate", "Safeguard", "Soft Water",
+            "Spare", "Spray", "Stare", "Tamp", "Teamwork", "Tribute", "Tsunami", "Water Bomb",
+            "Fountain Beam", "Fusion Barrage"
+        ]
     },
 
     'glintera-electric-geoknight': {
@@ -8743,7 +9183,16 @@ var loomians = {
             attackR: 111,
             defenseR: 111,
             speed: 70
-        }
+        },
+        movepool: [
+            "Bane of Haste", "Barter", "Body Slam", "Boulder Blast", "Bulk Up", "Burrow",
+            "Clay Slap", "Dodge", "Earthquake", "Eerie Stare", "Electro Punch", "Ill Will", "Jolt",
+            "Jump Start", "Landslide", "Mud Spatter", "Mudslide", "Peace Of Mind", "Pebble Toss",
+            "Power Focus", "Power Siphon", "Precision Bolt", "Raging Howl", "Raging Tackle",
+            "Rejuvenate", "Resonate", "Safeguard", "Spare", "Stare", "Static Shock", "Stun", "Tamp",
+            "Teamwork", "Thunder Clap", "Thunder Crash", "Thunderstrike", "Tribute", "Zip-Zap",
+            "Strategic Surge", "Fusion Barrage"
+        ]
     },
 
     'glintera-light-geoknight': {
@@ -8764,7 +9213,15 @@ var loomians = {
             attackR: 111,
             defenseR: 111,
             speed: 70
-        }
+        },
+        movepool: [
+            "Bane of Haste", "Barter", "Body Slam", "Boulder Blast", "Bulk Up", "Burrow",
+            "Clay Slap", "Dodge", "Earthquake", "Eerie Stare", "Energy Surge", "Flash",
+            "Gamma Pulse", "Ill Will", "Landslide", "Lightspeed Ray", "Luster Loot", "Mud Spatter",
+            "Mudslide", "Nova Blast", "Peace Of Mind", "Pebble Toss", "Power Focus", "Raging Howl",
+            "Raging Tackle", "Rejuvenate", "Resonate", "Safeguard", "Shine", "Spare", "Stare",
+            "Swiften", "Tamp", "Teamwork", "Tribute", "Glow Beam", "Fusion Barrage"
+        ]
     },
 
     'glintera-dark-geoknight': {
@@ -8785,16 +9242,27 @@ var loomians = {
             attackR: 111,
             defenseR: 111,
             speed: 70
-        }
+        },
+        movepool: [
+            "Aggravate", "Bamboozle", "Bane of Haste", "Barter", "Body Slam", "Boulder Blast",
+            "Bulk Up", "Burrow", "Clay Slap", "Dark Surge", "Dodge", "Earthquake", "Eerie Stare",
+            "Ill Will", "Landslide", "Mud Spatter", "Mudslide", "Peace Of Mind", "Pebble Toss",
+            "Power Focus", "Provoke", "Raging Howl", "Raging Tackle", "Rant", "Rejuvenate",
+            "Resonate", "Safeguard", "Slap Down", "Spare", "Square One", "Stare", "Tamp", "Teamwork",
+            "Tribute", "Tricky Tactics", "Rancorous Rollout", "Fusion Barrage"
+        ]
     },
 
     noctulite: {
         name: "Noctulite",
         types: ["Metal", "Ancient"],
+        abilities: ["Reflective","Sharp Focus"],
+        sAbility: ["Finesse"],
         finalEvo: false,
         tier: "NFE",
         weight: 25,
         height: 21,
+        typeVariants: [{ ability: "Reflective", typeChart: "Reflective" }],
         baseStats: {
             hp: 43,
             energy: 68,
@@ -8803,14 +9271,26 @@ var loomians = {
             attackR: 69,
             defenseR: 34,
             speed: 91
-        }
+        },
+        movepool: [
+            "Air Shot", "Air Whip", "Bait", "Barbs", "Bulk Up", "Dino Claws", "Dive Bomb", "Dodge",
+            "Double Beat", "Draco Beam", "Drudge", "Deja Vu", "Energy Break", "Gnarly Gash", "Gnaw",
+            "Hullabaloo", "Ill Will", "Jet Stream", "Mega Chomp", "Metal Blast", "Metal Shriek",
+            "Metal Swipes", "Nab", "Nosedive", "Outburst", "Power Focus", "Primal Slash", "Provoke",
+            "Raging Howl", "Rant", "Reflection Burst", "Resonate", "Safeguard", "Shadow Pulse",
+            "Shard Storm", "Shrewd Blast", "Slash", "Spare", "Stretch", "Swipe", "Tear Down",
+            "Tricky Tactics", "Typhoon", "Vice Jaws"
+        ]
     },
 
     bismyotis: {
         name: "Bismyotis",
         types: ["Metal", "Ancient"],
+        abilities: ["Reflective","Sharp Focus"],
+        sAbility: ["Finesse"],
         weight: 70,
         height: 56,
+        typeVariants: [{ ability: "Reflective", typeChart: "Reflective" }],
         baseStats: {
             hp: 73,
             energy: 86,
@@ -8819,12 +9299,23 @@ var loomians = {
             attackR: 101,
             defenseR: 49,
             speed: 112
-        }
+        },
+        movepool: [
+            "Air Shot", "Air Whip", "Bait", "Barbs", "Bulk Up", "Dino Claws", "Dive Bomb", "Dodge",
+            "Double Beat", "Draco Beam", "Drudge", "Deja Vu", "Energy Break", "Forged Claws",
+            "Gnarly Gash", "Gnaw", "Hullabaloo", "Ill Will", "Jet Stream", "Mega Chomp",
+            "Metal Blast", "Metal Shriek", "Metal Swipes", "Nab", "Nosedive", "Outburst",
+            "Power Focus", "Primal Slash", "Provoke", "Raging Howl", "Rant", "Reflection Burst",
+            "Resonate", "Safeguard", "Shadow Pulse", "Shard Storm", "Shrewd Blast", "Slash", "Spare",
+            "Stretch", "Swipe", "Tear Down", "Tricky Tactics", "Typhoon", "Vice Jaws"
+        ]
     },
 
     pikbug: {
         name: "Pikbug",
         types: ["Bug", "Metal"],
+        abilities: ["Illuminate","Earthmover"],
+        sAbility: ["Overclock"],
         finalEvo: false,
         tier: "NFE",
         weight: 6,
@@ -8838,12 +9329,21 @@ var loomians = {
             attackR: 21,
             defenseR: 38,
             speed: 31
-        }
+        },
+        movepool: [
+            "Accelerate", "Barbs", "Barter", "Bash", "Blindspot Batter", "Body Slam", "Brawn Boost",
+            "Bug Bite", "Burrow", "Counter Poise", "Dodge", "Double Whack", "Earthquake", "Flash",
+            "Gamma Pulse", "Heavy Bash", "Ill Will", "Light Dash", "Lunge", "Metal Shriek",
+            "Metal Swipes", "Mudslide", "Pester", "Radiant Rush", "Raging Tackle", "Shine", "Slash",
+            "Spare", "Steel Crusher", "Strike", "Swipe", "Teamwork", "Tear Down", "Vice Jaws"
+        ]
     },
 
     crawlley: {
         name: "Crawlley",
         types: ["Bug", "Metal"],
+        abilities: ["Illuminate","Earthmover"],
+        sAbility: ["Overclock"],
         finalEvo: false,
         tier: "NFE",
         weight: 86,
@@ -8857,12 +9357,22 @@ var loomians = {
             attackR: 30,
             defenseR: 53,
             speed: 56
-        }
+        },
+        movepool: [
+            "Accelerate", "Barbs", "Barter", "Bash", "Blindspot Batter", "Body Crash", "Body Slam",
+            "Brawn Boost", "Bug Bite", "Burrow", "Counter Poise", "Dodge", "Double Whack",
+            "Earthquake", "Flash", "Gamma Pulse", "Heavy Bash", "Ill Will", "Light Dash", "Lunge",
+            "Metal Shriek", "Metal Swipes", "Mudslide", "Pester", "Radiant Rush", "Raging Tackle",
+            "Shine", "Slash", "Spare", "Steel Crusher", "Strike", "Swipe", "Teamwork", "Tear Down",
+            "Vice Jaws"
+        ]
     },
 
     carapede: {
         name: "Carapede",
         types: ["Bug", "Metal"],
+        abilities: ["Illuminate","Earthmover"],
+        sAbility: ["Overclock"],
         weight: 308,
         height: 160,
         typeVariants: [{ ability: "Earthmover", typeChart: "Earthmover" }],
@@ -8874,12 +9384,22 @@ var loomians = {
             attackR: 39,
             defenseR: 76,
             speed: 91
-        }
+        },
+        movepool: [
+            "Accelerate", "Barbs", "Barter", "Bash", "Blindspot Batter", "Body Crash", "Body Slam",
+            "Brawn Boost", "Bug Bite", "Burrow", "Counter Poise", "Dodge", "Double Whack",
+            "Earthquake", "Flash", "Gamma Pulse", "Heavy Bash", "Ill Will", "Light Dash", "Lunge",
+            "Metal Shriek", "Metal Swipes", "Mudslide", "Pester", "Radiant Rush", "Raging Tackle",
+            "Shine", "Slash", "Spare", "Steel Crusher", "Strike", "Swipe", "Teamwork", "Tear Down",
+            "Undermine", "Vice Jaws"
+        ]
     },
 
     kumiro: {
         name: "Kumiro",
         types: ["Ice", "Spirit"],
+        abilities: ["Dead of Winter"],
+        sAbility: ["Sob"],
         finalEvo: false,
         tier: "NFE",
         weight: 11,
@@ -8892,12 +9412,21 @@ var loomians = {
             attackR: 65,
             defenseR: 59,
             speed: 67
-        }
+        },
+        movepool: [
+            "Barter", "Chilly Chomp", "Dodge", "Deja Vu", "Fade Away", "Final Ruse", "Flurry",
+            "Frost Beam", "Frost Breath", "Growl", "Harmonious Chord", "High-Pitch Screech",
+            "Hullabaloo", "Hypnotize", "Icicle Trap", "Ill Will", "Mind's Eye", "Phantom Slash",
+            "Power Focus", "Provoke", "Shadow Sprint", "Shriek", "Slap Down", "Soul Storm", "Spare",
+            "Spectral Burst", "Spike Rush", "Stun", "Stupefy", "Tricky Tactics"
+        ]
     },
 
     vixumi: {
         name: "Vixumi",
         types: ["Ice", "Spirit"],
+        abilities: ["Dead of Winter"],
+        sAbility: ["Soul Hoarder"],
         weight: 81,
         height: 75,
         baseStats: {
@@ -8908,14 +9437,25 @@ var loomians = {
             attackR: 96,
             defenseR: 103,
             speed: 106
-        }
+        },
+        movepool: [
+            "Barter", "Chilly Chomp", "Dodge", "Deja Vu", "Fade Away", "Final Ruse", "Flurry",
+            "Frost Beam", "Frost Blast", "Frost Breath", "Growl", "Harmonious Chord",
+            "High-Pitch Screech", "Hullabaloo", "Hypnotize", "Icicle Trap", "Ill Will", "Mind's Eye",
+            "Phantom Slash", "Power Focus", "Provoke", "Shadow Sprint", "Shriek", "Slap Down",
+            "Soul Storm", "Spare", "Spectral Burst", "Spike Rush", "Stun", "Stupefy",
+            "Tricky Tactics"
+        ]
     },
 
     vollops: {
         name: "Vollops",
         types: ["Spirit", "Electric"],
+        abilities: ["Rush Hour","Shifty"],
+        sAbility: ["Hover"],
         weight: 2,
         height: 28,
+        typeVariants: [{ ability: "Hover", typeChart: "Hover" }],
         baseStats: {
             hp: 69,
             energy: 75,
@@ -8924,12 +9464,22 @@ var loomians = {
             attackR: 96,
             defenseR: 86,
             speed: 120
-        }
+        },
+        movepool: [
+            "Accelerate", "Bane of Haste", "Body Slam", "Charade", "Dodge", "Deja Vu", "Ear Slap",
+            "Energize", "Energy Break", "Fade Away", "Final Ruse", "Hazy Shroud", "Headbutt",
+            "Hullabaloo", "Jolt", "Phantom Slash", "Precision Bolt", "Preemptive Strike", "Provoke",
+            "Raging Howl", "Rant", "Shadow Sprint", "Skulk", "Slap Down", "Spare", "Spectral Burst",
+            "Startle", "Static Shock", "Stretch", "Stun", "Teamwork", "Thunder Chomp",
+            "Thunderstorm", "Thunderstrike", "Zip-Zap"
+        ]
     },
 
     snifflin: {
         name: "Snifflin",
         types: ["Ice", "Simple"],
+        abilities: ["Greed","Clingy"],
+        sAbility: ["Lazy"],
         finalEvo: false,
         tier: "NFE",
         weight: 40,
@@ -8942,12 +9492,21 @@ var loomians = {
             attackR: 36,
             defenseR: 38,
             speed: 52
-        }
+        },
+        movepool: [
+            "Barter", "Bitter Cold", "Body Crash", "Body Slam", "Bulk Up", "Dodge", "Frost Beam",
+            "Frost Breath", "Frost Punch", "Ice Hammer", "Icicle Trap", "Icicle Tremor", "Ill Will",
+            "Mega Punch", "Nab", "Pounce", "Power Focus", "Provoke", "Raging Tackle", "Rant",
+            "Scapegoat", "Slap Down", "Slumber", "Snot Shot", "Spare", "Swat", "Swipe", "Teamwork",
+            "Tease", "Tricky Tactics"
+        ]
     },
 
     nostroll: {
         name: "Nostroll",
         types: ["Ice", "Simple"],
+        abilities: ["Greed","Clingy"],
+        sAbility: ["Lazy"],
         weight: 233,
         height: 102,
         baseStats: {
@@ -8958,16 +9517,26 @@ var loomians = {
             attackR: 53,
             defenseR: 70,
             speed: 72
-        }
+        },
+        movepool: [
+            "Barter", "Bitter Cold", "Body Crash", "Body Slam", "Bulk Up", "Dodge", "Frost Beam",
+            "Frost Breath", "Frost Punch", "Ice Hammer", "Icicle Trap", "Icicle Tremor", "Ill Will",
+            "Mega Punch", "Nab", "Pounce", "Power Focus", "Provoke", "Raging Tackle", "Rant",
+            "Scapegoat", "Slap Down", "Slumber", "Snot Shot", "Spare", "Swat", "Swipe", "Teamwork",
+            "Tease", "Tricky Tactics", "Parasomnia"
+        ]
     },
 
     svelpup: {
         name: "Svelpup",
         types: ["Water", "Ice"],
+        abilities: ["Insulated","Sob"],
+        sAbility: ["Rain Rush"],
         finalEvo: false,
         tier: "NFE",
         weight: 8,
         height: 21,
+        typeVariants: [{ ability: "Insulated", typeChart: "Insulated" }],
         baseStats: {
             hp: 55,
             energy: 49,
@@ -8976,16 +9545,27 @@ var loomians = {
             attackR: 34,
             defenseR: 26,
             speed: 36
-        }
+        },
+        movepool: [
+            "Body Slam", "Bulk Up", "Chilly Chomp", "Dawdle", "Daydream", "Dodge", "Flurry",
+            "Frost Beam", "Gnaw", "Hydro Slash", "Icicle Fangs", "Icicle Trap", "Icicle Tremor",
+            "Ill Will", "Maroon", "Plunge", "Preemptive Strike", "Provoke", "Quick Pounce",
+            "Rejuvenate", "Rogue Assault", "Scapegoat", "Slash", "Sleet Shot", "Soft Water", "Spare",
+            "Spike Rush", "Spray", "Swat", "Swipe", "Teamwork", "Tease", "Tricky Tactics", "Tsunami",
+            "Water Bomb", "Wave Wrecker"
+        ]
     },
 
     sigleo: {
         name: "Sigleo",
         types: ["Water", "Ice"],
+        abilities: ["Insulated","Hasty"],
+        sAbility: ["Rain Rush"],
         finalEvo: false,
         tier: "NFE",
         weight: 61,
         height: 56,
+        typeVariants: [{ ability: "Insulated", typeChart: "Insulated" }],
         baseStats: {
             hp: 83,
             energy: 68,
@@ -8994,14 +9574,25 @@ var loomians = {
             attackR: 53,
             defenseR: 61,
             speed: 78
-        }
+        },
+        movepool: [
+            "Body Slam", "Bulk Up", "Chilly Chomp", "Dawdle", "Daydream", "Dodge", "Driving Force",
+            "Flurry", "Frost Beam", "Gnaw", "Hydro Slash", "Icicle Fangs", "Icicle Trap",
+            "Icicle Tremor", "Ill Will", "Maroon", "Plunge", "Preemptive Strike", "Provoke",
+            "Quick Pounce", "Rejuvenate", "Rogue Assault", "Scapegoat", "Sharpen", "Slash",
+            "Sleet Shot", "Soft Water", "Spare", "Spike Rush", "Spray", "Swat", "Swipe", "Teamwork",
+            "Tease", "Tricky Tactics", "Tsunami", "Water Bomb", "Wave Wrecker"
+        ]
     },
 
     berserus: {
         name: "Berserus",
         types: ["Water", "Ice"],
+        abilities: ["Hasty","Insulated"],
+        sAbility: ["Spoils of War"],
         weight: 187,
         height: 92,
+        typeVariants: [{ ability: "Insulated", typeChart: "Insulated" }],
         baseStats: {
             hp: 101,
             energy: 78,
@@ -9010,16 +9601,27 @@ var loomians = {
             attackR: 59,
             defenseR: 113,
             speed: 42
-        }
+        },
+        movepool: [
+            "Bulk Up", "Dodge", "Driving Force", "Frigid Frenzy", "Frost Beam", "Icicle Fangs",
+            "Icicle Trap", "Icicle Tremor", "Ill Will", "Maroon", "Plunge", "Rejuvenate", "Teamwork",
+            "Tsunami", "Wave Wrecker", "Daydream", "Gnaw", "Spray", "Flurry", "Dawdle", "Swat",
+            "Water Bomb", "Sleet Shot", "Quick Pounce", "Sharpen", "Hydro Slash", "Chilly Chomp",
+            "Swipe", "Scapegoat", "Body Slam", "Preemptive Strike", "Provoke", "Rogue Assault",
+            "Slash", "Soft Water", "Spike Rush", "Tease", "Tricky Tactics", "Spare"
+        ]
     },
 
     tadplode: {
         name: "Tadplode",
         types: ["Ice"],
+        abilities: ["Combustible","Detonate"],
+        sAbility: ["High Explosive"],
         finalEvo: false,
         tier: "NFE",
         weight: 6,
         height: 8,
+        typeVariants: [{ ability: "Combustible", typeChart: "Combustible" }],
         baseStats: {
             hp: 50,
             energy: 60,
@@ -9028,14 +9630,23 @@ var loomians = {
             attackR: 88,
             defenseR: 45,
             speed: 34
-        }
+        },
+        movepool: [
+            "Brace", "Burn Up", "Climate Cannon", "Coconut Bomb", "Daydream", "Dodge", "Explosion",
+            "Flurry", "Frost Beam", "Frost Breath", "Harmonious Chord", "High-Pitch Screech",
+            "Icicle Trap", "Peace Of Mind", "Poison", "Power Focus", "Quick Pounce", "Raging Howl",
+            "Resonate", "Shriek", "Sleet Shot", "Spare"
+        ]
     },
 
     nitroad: {
         name: "Nitroad",
         types: ["Ice", "Fire"],
+        abilities: ["Combustible","Detonate"],
+        sAbility: ["High Explosive"],
         weight: 105,
         height: 62,
+        typeVariants: [{ ability: "Combustible", typeChart: "Combustible" }],
         baseStats: {
             hp: 100,
             energy: 86,
@@ -9044,12 +9655,21 @@ var loomians = {
             attackR: 119,
             defenseR: 87,
             speed: 41
-        }
+        },
+        movepool: [
+            "Brace", "Burn Up", "Climate Cannon", "Coconut Bomb", "Daydream", "Dodge", "Explosion",
+            "Fire Breath", "Flurry", "Frost Beam", "Frost Breath", "Harmonious Chord",
+            "High-Pitch Screech", "Icicle Trap", "Peace Of Mind", "Pepper Burst", "Poison",
+            "Power Focus", "Quick Pounce", "Raging Flame", "Raging Howl", "Resonate", "Shriek",
+            "Sleet Shot", "Spare"
+        ]
     },
 
     snugguin: {
         name: "Snugguin",
         types: ["Ice"],
+        abilities: ["Snowball"],
+        sAbility: ["Snow Glider"],
         finalEvo: false,
         tier: "NFE",
         weight: 5,
@@ -9062,12 +9682,19 @@ var loomians = {
             attackR: 21,
             defenseR: 18,
             speed: 44
-        }
+        },
+        movepool: [
+            "Augment", "Bulk Up", "Dodge", "Deja Vu", "Frost Beam", "Icicle Trap", "Ill Will",
+            "Memorize", "Outburst", "Plunge", "Preemptive Strike", "Provoke", "Raging Tackle",
+            "Rogue Assault", "Safeguard", "Snowdozer", "Spare", "Talent Trade", "Tear Down", "Tease"
+        ]
     },
 
     penguard: {
         name: "Penguard",
         types: ["Ice"],
+        abilities: ["Recruit"],
+        sAbility: ["Snow Glider"],
         finalEvo: false,
         tier: "NFE",
         weight: 39,
@@ -9080,12 +9707,21 @@ var loomians = {
             attackR: 48,
             defenseR: 66,
             speed: 59
-        }
+        },
+        movepool: [
+            "Augment", "Battle Chime", "Body Slam", "Brawn Boost", "Bulk Up", "Dodge", "Deja Vu",
+            "Frost Beam", "Frost Punch", "Headbutt", "Icicle Trap", "Icicle Tremor", "Ill Will",
+            "Memorize", "Outburst", "Plunge", "Preemptive Strike", "Provoke", "Raging Tackle",
+            "Rogue Assault", "Rough Up", "Safeguard", "Slap Down", "Snowdozer", "Spare",
+            "Talent Trade", "Tear Down", "Tease", "Tricky Tactics", "Vital Jab"
+        ]
     },
 
     frigicrest: {
         name: "Frigicrest",
         types: ["Ice"],
+        abilities: ["Veteran"],
+        sAbility: ["Snow Glider"],
         weight: 115,
         height: 73,
         baseStats: {
@@ -9096,12 +9732,22 @@ var loomians = {
             attackR: 62,
             defenseR: 87,
             speed: 69
-        }
+        },
+        movepool: [
+            "Augment", "Battle Chime", "Body Slam", "Brawn Boost", "Bulk Up", "Dodge",
+            "Dual Frostblade", "Deja Vu", "Frost Beam", "Frost Punch", "Headbutt", "Icicle Trap",
+            "Icicle Tremor", "Ill Will", "Memorize", "Outburst", "Plunge", "Preemptive Strike",
+            "Provoke", "Raging Tackle", "Rogue Assault", "Rough Up", "Safeguard", "Slap Down",
+            "Snowdozer", "Spare", "Talent Trade", "Tear Down", "Tease", "Tricky Tactics",
+            "Vital Jab"
+        ]
     },
 
     plasmite: {
         name: "Plasmite",
         types: ["Bug", "Fire"],
+        abilities: ["Energy-Feeding","Gain-Feeding"],
+        sAbility: ["Self-Destruct"],
         finalEvo: false,
         tier: "NFE",
         weight: 11,
@@ -9114,12 +9760,21 @@ var loomians = {
             attackR: 48,
             defenseR: 56,
             speed: 57
-        }
+        },
+        movepool: [
+            "Blaze Rush", "Body Slam", "Bug Bite", "Dodge", "Eerie Stare", "Fire Breath",
+            "Fire Slam", "Headbutt", "Ill Will", "Parasitize", "Pepper Burst", "Pester",
+            "Pestilence", "Poison", "Raging Flame", "Singe", "Gnaw", "Drudge", "Blaze of Glory",
+            "Health Gift", "Jet Stream", "Life Drain", "Mind Drain", "Nosedive", "Pheroblast",
+            "Power Focus", "Tribute"
+        ]
     },
 
     coagulex: {
         name: "Coagulex",
         types: ["Bug", "Fire"],
+        abilities: ["Energy-Feeding","Gain-Feeding"],
+        sAbility: ["Self-Destruct"],
         weight: 44,
         height: 109,
         baseStats: {
@@ -9130,7 +9785,14 @@ var loomians = {
             attackR: 82,
             defenseR: 56,
             speed: 130
-        }
+        },
+        movepool: [
+            "Blaze Rush", "Bloodmeal", "Body Slam", "Bug Bite", "Dodge", "Drudge", "Eerie Stare",
+            "Fire Breath", "Fire Slam", "Gnaw", "Headbutt", "Ill Will", "Parasitize", "Pepper Burst",
+            "Pester", "Pestilence", "Poison", "Raging Flame", "Singe", "Wing Slap", "Blaze of Glory",
+            "Health Gift", "Jet Stream", "Life Drain", "Mind Drain", "Nosedive", "Pheroblast",
+            "Power Focus", "Tribute"
+        ]
     },
 
     embryx: {
@@ -9149,7 +9811,15 @@ var loomians = {
             attackR: 89,
             defenseR: 57,
             speed: 91
-        }
+        },
+        movepool: [
+            "Aggravate", "Aura Burst", "Bluster Burst", "Body Slam", "Confound", "Dark Surge",
+            "Dissonant Chord", "Dodge", "Draco Beam", "Energy Break", "Gain Drain", "Gnarly Gash",
+            "Hook Wave", "Hullabaloo", "Ill Will", "Jet Stream", "Mega Chomp", "Nosedive",
+            "Outburst", "Primal Slash", "Provoke", "Raging Howl", "Raging Tackle", "Rant",
+            "Resonate", "Rogue Assault", "Sharpen", "Shrewd Blast", "Shriek", "Slap Down", "Stare",
+            "Stretch", "Tricky Tactics", "Vital Surge"
+        ]
     },
 
     cocoonyx: {
@@ -9168,7 +9838,15 @@ var loomians = {
             attackR: 89,
             defenseR: 97,
             speed: 53
-        }
+        },
+        movepool: [
+            "Aggravate", "Aura Burst", "Bluster Burst", "Body Slam", "Confound", "Dark Surge",
+            "Dissonant Chord", "Dodge", "Draco Beam", "Energy Break", "Gain Drain", "Gnarly Gash",
+            "Hook Wave", "Hullabaloo", "Ill Will", "Jet Stream", "Mega Chomp", "Nosedive",
+            "Outburst", "Primal Slash", "Provoke", "Raging Howl", "Raging Tackle", "Rant",
+            "Resonate", "Rogue Assault", "Sharpen", "Shrewd Blast", "Shriek", "Slap Down", "Stare",
+            "Stretch", "Tamp", "Tricky Tactics", "Vital Surge"
+        ]
     },
 
     archanox: {
@@ -9185,16 +9863,27 @@ var loomians = {
             attackR: 129,
             defenseR: 87,
             speed: 106
-        }
+        },
+        movepool: [
+            "Aggravate", "Aura Burst", "Bluster Burst", "Body Slam", "Dark Surge", "Dissonant Chord",
+            "Dodge", "Draco Beam", "Energy Break", "Gain Drain", "Gnarly Gash", "Hook Wave",
+            "Hullabaloo", "Ill Will", "Jet Stream", "Lash Out", "Mega Chomp", "Nosedive", "Outburst",
+            "Primal Slash", "Provoke", "Raging Howl", "Raging Tackle", "Rant", "Resonate",
+            "Rogue Assault", "Sharpen", "Shrewd Blast", "Shriek", "Slap Down", "Stare", "Stretch",
+            "Tamp", "Tricky Tactics", "Vital Surge", "Confound"
+        ]
     },
 
     'koz-moh': {
         name: "Koz-Moh",
         types: ["Metal", "Simple"],
+        abilities: ["Apprehension","Hover"],
+        sAbility: ["Caddie"],
         finalEvo: false,
         tier: "NFE",
         weight: 16,
         height: 29,
+        typeVariants: [{ ability: "Hover", typeChart: "Hover" }],
         baseStats: {
             hp: 73,
             energy: 61,
@@ -9203,16 +9892,26 @@ var loomians = {
             attackR: 27,
             defenseR: 27,
             speed: 58
-        }
+        },
+        movepool: [
+            "Accelerate", "Bait", "Barbs", "Bash", "Body Slam", "Dodge", "Deja Vu", "Examine",
+            "Mass Impact", "Mega Punch", "Metal Swipes", "Nab", "Preemptive Strike", "Punch",
+            "Raging Tackle", "Return to Sender", "Rough Up", "Slap Down", "Spare", "Steel Crusher",
+            "Strike", "Stun", "Swat", "Swipe", "Teamwork", "Tear Down", "Thunder Crash",
+            "Thunder Slam"
+        ]
     },
 
     'ohni-on': {
         name: "Ohni-On",
         types: ["Metal", "Simple"],
+        abilities: ["Extended Reach","Hover"],
+        sAbility: ["Caddie"],
         finalEvo: false,
         tier: "NFE",
         weight: 55,
         height: 52,
+        typeVariants: [{ ability: "Hover", typeChart: "Hover" }],
         baseStats: {
             hp: 98,
             energy: 78,
@@ -9221,14 +9920,24 @@ var loomians = {
             attackR: 38,
             defenseR: 38,
             speed: 67
-        }
+        },
+        movepool: [
+            "Accelerate", "Bait", "Barbs", "Bash", "Body Slam", "Dodge", "Deja Vu", "Examine",
+            "Heavy Bash", "Mass Impact", "Mega Punch", "Metal Swipes", "Nab", "Preemptive Strike",
+            "Punch", "Raging Tackle", "Return to Sender", "Rough Up", "Slap Down", "Spare",
+            "Steel Crusher", "Strike", "Stun", "Swat", "Swipe", "Teamwork", "Tear Down",
+            "Thunder Crash", "Thunder Slam"
+        ]
     },
 
     'koz-mech': {
         name: "Koz-Mech",
         types: ["Metal", "Simple"],
+        abilities: ["Extended Reach","Hover"],
+        sAbility: ["Caddie"],
         weight: 81,
         height: 57,
+        typeVariants: [{ ability: "Hover", typeChart: "Hover" }],
         baseStats: {
             hp: 130,
             energy: 99,
@@ -9237,12 +9946,21 @@ var loomians = {
             attackR: 49,
             defenseR: 49,
             speed: 83
-        }
+        },
+        movepool: [
+            "Accelerate", "Bait", "Barbs", "Bash", "Body Slam", "Dodge", "Deja Vu", "Examine",
+            "Grapple Grip", "Heavy Bash", "Mass Impact", "Mega Punch", "Metal Swipes", "Nab",
+            "Preemptive Strike", "Punch", "Raging Tackle", "Return to Sender", "Rough Up",
+            "Slap Down", "Spare", "Steel Crusher", "Strike", "Stun", "Swat", "Swipe", "Teamwork",
+            "Tear Down", "Thunder Crash", "Thunder Slam"
+        ]
     },
 
     navilite: {
         name: "Navilite",
         types: ["Metal"],
+        abilities: ["Communication","Solar Powered"],
+        sAbility: ["Extraterrestrial"],
         finalEvo: false,
         tier: "NFE",
         weight: 106,
@@ -9256,12 +9974,19 @@ var loomians = {
             attackR: 60,
             defenseR: 60,
             speed: 60
-        }
+        },
+        movepool: [
+            "Augment", "Barbs", "Bash", "Brace", "Dodge", "Heavy Bash", "Metal Blast",
+            "Metal Shriek", "Power Focus", "Reflection Burst", "Rejuvenate", "Shard Storm", "Stare",
+            "Steel Crusher", "Tune-up"
+        ]
     },
 
     xenark: {
         name: "Xenark",
         types: ["Metal", "Dark"],
+        abilities: ["Remorseless","Solar Powered"],
+        sAbility: ["Extraterrestrial"],
         weight: 86,
         height: 92,
         typeVariants: [{ ability: "Solar Powered", typeChart: "SolarPowered" }],
@@ -9273,12 +9998,20 @@ var loomians = {
             attackR: 60,
             defenseR: 90,
             speed: 90
-        }
+        },
+        movepool: [
+            "Augment", "Baffle", "Barbs", "Bash", "Brace", "Calamitous Crash", "Dark Surge", "Dodge",
+            "Gain Drain", "Gnarly Gash", "Heavy Bash", "Ill Will", "Metal Blast", "Metal Shriek",
+            "Power Focus", "Provoke", "Rant", "Reflection Burst", "Rejuvenate", "Shard Storm",
+            "Sharpen", "Slap Down", "Slash", "Stare", "Steel Crusher", "Tune-up"
+        ]
     },
 
     radiarc: {
         name: "Radiarc",
         types: ["Metal", "Electric"],
+        abilities: ["Communication","Solar Powered"],
+        sAbility: ["Extraterrestrial"],
         weight: 161,
         height: 74,
         typeVariants: [{ ability: "Solar Powered", typeChart: "SolarPowered" }],
@@ -9290,12 +10023,20 @@ var loomians = {
             attackR: 90,
             defenseR: 120,
             speed: 75
-        }
+        },
+        movepool: [
+            "Augment", "Barbs", "Bash", "Brace", "Disperse", "Dodge", "Heavy Bash", "Hullabaloo",
+            "Jump Start", "Metal Blast", "Metal Shriek", "Power Focus", "Recharge",
+            "Reflection Burst", "Rejuvenate", "Safeguard", "Shard Storm", "Stare", "Steel Crusher",
+            "Stun", "Teamwork", "Thunderstrike", "Tune-up", "Zip-Zap"
+        ]
     },
 
     eagrim: {
         name: "Eagrim",
         types: ["Electric", "Air"],
+        abilities: ["Glide","Turbulent"],
+        sAbility: ["Wind Summon"],
         finalEvo: false,
         tier: "NFE",
         weight: 16,
@@ -9308,12 +10049,21 @@ var loomians = {
             attackR: 50,
             defenseR: 40,
             speed: 55
-        }
+        },
+        movepool: [
+            "Air Whip", "Body Slam", "Brace", "Bulk Up", "Dodge", "Gale Force", "Headbutt",
+            "Ill Will", "Jet Stream", "Mega Punch", "Nosedive", "Peck", "Pounce", "Power Siphon",
+            "Provoke", "Rogue Assault", "Spare", "Squawk", "Tear Down", "Thunder Crash",
+            "Thunderstrike", "Static Shock", "Air Blade", "Thunder Slam", "Slash", "Perch", "Gust",
+            "Double Beat", "Energize", "Jolt", "Power Focus", "Rough Up", "Stun", "Swat", "Typhoon"
+        ]
     },
 
     fowlgur: {
         name: "Fowlgur",
         types: ["Electric", "Air"],
+        abilities: ["Glide","Turbulent"],
+        sAbility: ["Wind Summon"],
         finalEvo: false,
         tier: "NFE",
         weight: 44,
@@ -9326,12 +10076,22 @@ var loomians = {
             attackR: 60,
             defenseR: 55,
             speed: 80
-        }
+        },
+        movepool: [
+            "Air Blade", "Air Whip", "Body Slam", "Brace", "Brawn Boost", "Bulk Up", "Dodge",
+            "Double Beat", "Energize", "Gale Force", "Gust", "Headbutt", "Ill Will", "Jet Stream",
+            "Jolt", "Mega Punch", "Nosedive", "Peck", "Perch", "Pounce", "Power Focus",
+            "Power Siphon", "Provoke", "Rogue Assault", "Rough Up", "Slash", "Spare", "Squawk",
+            "Static Shock", "Stun", "Swat", "Tear Down", "Thunder Crash", "Thunder Slam",
+            "Thunderstrike", "Typhoon"
+        ]
     },
 
     fulgurath: {
         name: "Fulgurath",
         types: ["Electric", "Air"],
+        abilities: ["Glide","Turbulent"],
+        sAbility: ["Wind Summon"],
         weight: 153,
         height: 101,
         baseStats: {
@@ -9342,12 +10102,22 @@ var loomians = {
             attackR: 70,
             defenseR: 75,
             speed: 100
-        }
+        },
+        movepool: [
+            "Air Blade", "Air Whip", "Body Slam", "Brace", "Brawn Boost", "Bulk Up", "Dodge",
+            "Double Beat", "Energize", "Gale Force", "Gust", "Headbutt", "Ill Will", "Jet Stream",
+            "Jolt", "Mega Punch", "Nosedive", "Peck", "Perch", "Pounce", "Power Focus",
+            "Power Siphon", "Provoke", "Rogue Assault", "Rough Up", "Slash", "Spare", "Squawk",
+            "Static Shock", "Stun", "Swat", "Tear Down", "Thunder Crash", "Thunder Slam",
+            "Thunderstrike", "Typhoon", "Cyclone Vortex"
+        ]
     },
 
     sprigna: {
         name: "Sprigna",
         types: ["Ice", "Plant"],
+        abilities: ["Rain Rush","High Pressure"],
+        sAbility: ["Slick Scales"],
         finalEvo: false,
         tier: "NFE",
         weight: 5,
@@ -9360,12 +10130,21 @@ var loomians = {
             attackR: 72,
             defenseR: 63,
             speed: 65
-        }
+        },
+        movepool: [
+            "Bitter Cold", "Chilly Chomp", "Dodge", "Downpour", "Flurry", "Frost Beam",
+            "Frost Breath", "Hypnotize", "Ill Will", "Leaf Barrage", "Maroon", "Nature's Force",
+            "Peace Of Mind", "Petal Pummel", "Pine Shot", "Plunge", "Raging Howl", "Rejuvenate",
+            "Resonate", "Shriek", "Sleet Shot", "Spare", "Spray", "Stare", "Trip Root", "Tsunami",
+            "Water Bomb"
+        ]
     },
 
     kelpos: {
         name: "Kelpos",
         types: ["Ice", "Plant"],
+        abilities: ["Rain Rush","High Pressure"],
+        sAbility: ["Slick Scales"],
         finalEvo: false,
         tier: "NFE",
         weight: 16,
@@ -9378,12 +10157,21 @@ var loomians = {
             attackR: 96,
             defenseR: 74,
             speed: 86
-        }
+        },
+        movepool: [
+            "Bitter Cold", "Briar Block", "Chilly Chomp", "Dodge", "Downpour", "Flurry",
+            "Frost Beam", "Frost Breath", "Hullabaloo", "Hypnotize", "Ill Will", "Leaf Barrage",
+            "Life Drain", "Maroon", "Nature's Force", "Peace Of Mind", "Petal Pummel", "Pine Shot",
+            "Plunge", "Raging Howl", "Rejuvenate", "Resonate", "Shriek", "Sleet Shot", "Spare",
+            "Spray", "Stare", "Trip Root", "Tsunami", "Water Bomb", "Wonder Herb"
+        ]
     },
 
     slugoona: {
         name: "Slugoona",
         types: ["Ice", "Plant"],
+        abilities: ["Rain Rush","High Pressure"],
+        sAbility: ["Slick Scales"],
         weight: 75,
         height: 88,
         baseStats: {
@@ -9394,12 +10182,22 @@ var loomians = {
             attackR: 126,
             defenseR: 90,
             speed: 108
-        }
+        },
+        movepool: [
+            "Reservoir Deluge", "Bitter Cold", "Frost Beam", "Life Drain", "Peace Of Mind",
+            "Rejuvenate", "Tsunami", "Petal Pummel", "Flurry", "Spray", "Stare", "Shriek",
+            "Leaf Barrage", "Sleet Shot", "Water Bomb", "Maroon", "Wonder Herb", "Hullabaloo",
+            "Briar Block", "Chilly Chomp", "Dissonant Chord", "Downpour", "Frost Breath",
+            "Nature's Force", "Pine Shot", "Raging Howl", "Resonate", "Trip Root", "Dodge",
+            "Hypnotize", "Ill Will", "Plunge", "Spare"
+        ]
     },
 
     ignigrub: {
         name: "Ignigrub",
         types: ["Bug", "Fire"],
+        abilities: ["Premonition","Scorching Skin"],
+        sAbility: ["Upper Hand"],
         finalEvo: false,
         tier: "NFE",
         weight: 5,
@@ -9412,12 +10210,22 @@ var loomians = {
             attackR: 38,
             defenseR: 44,
             speed: 48
-        }
+        },
+        movepool: [
+            "Blaze Rush", "Blaze of Glory", "Body Crash", "Bug Bite", "Burn Up", "Burrow",
+            "Charred Claws", "Counter Poise", "Dodge", "Fire Breath", "Fire Slam", "Headbutt",
+            "Hook Wave", "Ill Will", "Judgement", "Lunge", "Parasitize", "Pepper Burst", "Pester",
+            "Power Focus", "Preemptive Strike", "Raging Flame", "Raging Tackle", "Rogue Assault",
+            "Rough Up", "Savage Horn", "Singe", "Spare", "Tribute", "Body Slam", "Empathize",
+            "Incinerate", "Outburst"
+        ]
     },
 
     caranade: {
         name: "Caranade",
         types: ["Bug", "Fire"],
+        abilities: ["Rev Up","Scorching Skin"],
+        sAbility: ["Upper Hand"],
         finalEvo: false,
         tier: "NFE",
         weight: 17,
@@ -9430,12 +10238,22 @@ var loomians = {
             attackR: 48,
             defenseR: 61,
             speed: 67
-        }
+        },
+        movepool: [
+            "Blaze Rush", "Blaze of Glory", "Body Crash", "Burn Up", "Charred Claws", "Dodge",
+            "Fire Breath", "Headbutt", "Ill Will", "Judgement", "Lunge", "Parasitize", "Power Focus",
+            "Preemptive Strike", "Raging Flame", "Raging Tackle", "Rogue Assault", "Savage Horn",
+            "Spare", "Tamp", "Tribute", "Bug Bite", "Singe", "Burrow", "Hook Wave", "Pester",
+            "Fire Slam", "Rough Up", "Counter Poise", "Pepper Burst", "Body Slam", "Empathize",
+            "Incinerate", "Outburst"
+        ]
     },
 
     stagnite: {
         name: "Stagnite",
         types: ["Bug", "Fire"],
+        abilities: ["Rev Up","Pugilist"],
+        sAbility: ["Upper Hand"],
         tier: "NFE",
         weight: 76,
         height: 78,
@@ -9447,7 +10265,15 @@ var loomians = {
             attackR: 58,
             defenseR: 82,
             speed: 113
-        }
+        },
+        movepool: [
+            "Blaze of Glory", "Bulk Up", "Burn Up", "Charred Claws", "Dodge", "Fire Breath",
+            "Ill Will", "Judgement", "Lunge", "Mega Punch", "Outburst", "Parasitize", "Pile Bunker",
+            "Preemptive Strike", "Raging Flame", "Raging Tackle", "Rogue Assault", "Savage Horn",
+            "Spare", "Tribute", "Bug Bite", "Singe", "Burrow", "Hook Wave", "Pester", "Fire Slam",
+            "Power Focus", "Rough Up", "Counter Poise", "Pepper Burst", "Tamp", "Body Crash",
+            "Headbutt", "Blaze Rush", "Body Slam", "Empathize", "Incinerate"
+        ]
     },
 
     mudmelo: {
@@ -9670,6 +10496,8 @@ var loomians = {
     yamashkigal: {
         name: "Yamashkigal",
         types: ["Metal", "Toxic"],
+        abilities: ["Noxious Razorback"],
+        sAbility: ["Virulent Hypnosis"],
         weight: 423,
         height: 337,
         baseStats: {
@@ -9680,7 +10508,14 @@ var loomians = {
             attackR: 55,
             defenseR: 85,
             speed: 115
-        }
+        },
+        movepool: [
+            "Baneful Bash", "Baneful Gnash", "Barbs", "Bash", "Brainwash", "Bulk Up", "Burrow",
+            "Cerebral Slash", "Confound", "Corrode", "Dodge", "Draco Beam", "Deja Vu", "Heavy Bash",
+            "Hypnotize", "Ill Will", "Judgement", "Outburst", "Poison", "Poison Barbs",
+            "Primal Slash", "Provoke", "Psychal Chomp", "Sharpen", "Shrewd Blast", "Slumber",
+            "Steel Crusher", "Venom Chomp", "Venom Slash", "Vice Jaws"
+        ]
     },
 
     cosmeleon: {

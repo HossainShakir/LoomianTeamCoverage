@@ -2,9 +2,11 @@ import React, { useState } from 'react';
 import '../App.css'; 
 
 const changelog = `
-- Added route 9 loomian icons
 - Added uhnne fair loomians (icons to be added)
+- Added route 9 loomian icons
+- Filled in most missing data
 - Fixed multiple visual bugs
+- Fixed issues with type-affecting abilities
 `;
 
 const LastUpdated = () => {
